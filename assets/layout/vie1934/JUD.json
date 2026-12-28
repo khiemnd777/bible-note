@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "JUD",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Lời đạt và chào-thăm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "heading", "text": "Đạo giả và thầy dối"},
+      {"verse": "3", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "heading", "text": "Khuyên về sự bền-đỗ"},
+      {"verse": "20", "type": "paragraph"},
+      {"verse": "24", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

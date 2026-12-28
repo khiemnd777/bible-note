@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "JOL",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Sự cào-cào tràn tới"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "heading", "text": "Khuyên về sự ăn-năn"},
+      {"verse": "13", "type": "paragraph"},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Ngày Đức Giê-hô-va đến gần"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "heading", "text": "Gọi đến sự ăn-năn"},
+      {"verse": "12", "type": "paragraph"},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "heading", "text": "Sự trở lại của ơn Đức Chúa Trời"},
+      {"verse": "18", "type": "paragraph"},
+      {"verse": "21", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1},
+      {"verse": "28", "type": "paragraph", "indent": 1},
+      {"verse": "30", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Sự phán-xét các nước"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "heading", "text": "Sự ban phước được hứa cho dân Đức Chúa Trời"},
+      {"verse": "18", "type": "paragraph"}
+    ]
+  }
+}

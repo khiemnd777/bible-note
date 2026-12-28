@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "1TH",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Lời đạt và chào-thăm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "heading", "text": "Tạ ơn vì người Tê-sa-lô-ni-ca ăn-ở theo đạo Chúa"},
+      {"verse": "2", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Cách cư-xử của Phao-lô đối với người Tê-sa-lô-ni-ca"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "heading", "text": "Người Tê-sa-lô-ni-ca trung-tín trong cơn thử-thách, là mão triều-thiên của Phao-lô"},
+      {"verse": "13", "type": "paragraph"},
+      {"verse": "17", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Sự sai Ti-mô-thê đi; lòng vui-mừng và ao-ước của Phao-lô"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1}
+    ],
+    "4": [
+      {"verse": "1", "type": "heading", "text": "Khuyên phải thánh-sạch, yêu-thương, khó-nhọc"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "heading", "text": "Sự sống lại và sự Chúa đến"},
+      {"verse": "13", "type": "paragraph"}
+    ],
+    "5": [
+      {"verse": "1", "type": "heading", "text": "Ngày của Chúa; sự tỉnh-thức"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "heading", "text": "Các lời khuyên-bảo khác"},
+      {"verse": "12", "type": "paragraph"},
+      {"verse": "13", "type": "paragraph", "offset": 63, "anchor": "Hãy ở cho", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "paragraph", "indent": 1},
+      {"verse": "28", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

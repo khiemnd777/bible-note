@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "GAL",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Lời đạt và chào-thăm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "heading", "text": "Chỉ có một Tin-lành mà thôi"},
+      {"verse": "6", "type": "paragraph"},
+      {"verse": "11", "type": "heading", "text": "Phao-lô trở về đạo được gọi làm sứ-đồ"},
+      {"verse": "11", "type": "paragraph"},
+      {"verse": "13", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Hội-thánh Giê-ru-sa-lem nhìn-nhận chức sứ-đồ của Phao-lô"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "heading", "text": "Phao-lô can Phi-e-rơ"},
+      {"verse": "11", "type": "paragraph"},
+      {"verse": "15", "type": "heading", "text": "Nhờ đức-tin được xưng công-bình; sự sống trong Đấng Christ"},
+      {"verse": "15", "type": "paragraph"}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Người được xưng công-bình bởi đức-tin, không bởi luật-pháp"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "heading", "text": "Lời hứa của Đức Chúa Trời có trước luật-pháp"},
+      {"verse": "15", "type": "paragraph"},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "heading", "text": "Luật-pháp dẫn đến Đấng Christ"},
+      {"verse": "21", "type": "paragraph"}
+    ],
+    "4": [
+      {"verse": "1", "type": "heading", "text": "Loài người ở dưới luật-pháp và ở dưới ân-điển"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "heading", "text": "Sự đổi ý của người Ga-la-ti"},
+      {"verse": "12", "type": "paragraph"},
+      {"verse": "21", "type": "heading", "text": "A-ga và Sa-ra, nghĩa bóng về hai sự giao-ước"},
+      {"verse": "21", "type": "paragraph"},
+      {"verse": "27", "type": "poetry", "offset": 16, "anchor": "Hỡi đàn bà", "indent": 1},
+      {"verse": "27", "type": "poetry", "offset": 81, "anchor": "Ngươi là kẻ", "indent": 1},
+      {"verse": "27", "type": "poetry", "offset": 170, "anchor": "Vì con cái", "indent": 1},
+      {"verse": "28", "type": "paragraph", "indent": 1}
+    ],
+    "5": [
+      {"verse": "1", "type": "heading", "text": "Sự tự-do của tín-đồ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "heading", "text": "Việc làm của xác-thịt và trái của Đức Thánh-Linh"},
+      {"verse": "13", "type": "paragraph"},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "26", "type": "paragraph", "indent": 1}
+    ],
+    "6": [
+      {"verse": "1", "type": "heading", "text": "Về sự nhịn-nhục và khiêm-nhường"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "heading", "text": "Gieo và gặt"},
+      {"verse": "6", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "heading", "text": "Phép cắt-bì; thập-tự-giá của Đấng Christ"},
+      {"verse": "12", "type": "paragraph"},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

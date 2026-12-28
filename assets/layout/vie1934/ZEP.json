@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "ZEP",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Sự ngăm-đe nước Giu-đa"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Sự ngăm-đe các dân ngoại khác"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Sự sửa-phạt Giê-ru-sa-lem. — Lời hứa cùng các tín-đồ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

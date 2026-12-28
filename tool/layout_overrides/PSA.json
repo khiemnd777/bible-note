@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "PSA",
+  "chapters": {
+    "23": [
+      {"verse": "1", "type": "heading", "text": "Đấng chăn giữ tôi"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "poetry"},
+      {"verse": "2", "type": "poetry", "offset": 46, "anchor": "Dẫn tôi đến", "indent": 1},
+      {"verse": "3", "type": "poetry"},
+      {"verse": "3", "type": "poetry", "offset": 26, "anchor": "Dẫn tôi vào", "indent": 1},
+      {"verse": "4", "type": "poetry"},
+      {"verse": "4", "type": "poetry", "offset": 38, "anchor": "Tôi sẽ chẳng", "indent": 1},
+      {"verse": "4", "type": "poetry", "offset": 87, "anchor": "Cây trượng", "indent": 1},
+      {"verse": "5", "type": "poetry"},
+      {"verse": "5", "type": "poetry", "offset": 21, "anchor": "Trước mặt", "indent": 1},
+      {"verse": "5", "type": "poetry", "offset": 50, "anchor": "Chúa xức dầu", "indent": 1},
+      {"verse": "5", "type": "poetry", "offset": 76, "anchor": "Chén tôi", "indent": 1},
+      {"verse": "6", "type": "poetry"},
+      {"verse": "6", "type": "poetry", "offset": 23, "anchor": "Phước hạnh", "indent": 1},
+      {"verse": "6", "type": "poetry", "offset": 64, "anchor": "Tôi sẽ ở", "indent": 1},
+      {"verse": "6", "type": "poetry", "offset": 97, "anchor": "Cho đến", "indent": 1}
+    ]
+  }
+}

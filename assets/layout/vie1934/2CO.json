@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "2CO",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Lời đạt và chào-thăm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "heading", "text": "Sự yên-ủi của Phao-lô trong cơn khốn-nạn"},
+      {"verse": "3", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "heading", "text": "Lòng thật-thà của Phao-lô"},
+      {"verse": "12", "type": "paragraph"},
+      {"verse": "15", "type": "heading", "text": "Vì những lẽ gì mà Phao-lô chưa về thành Cô-rinh-tô"},
+      {"verse": "15", "type": "paragraph"},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "heading", "text": "Kẻ có tội được tha-thứ"},
+      {"verse": "5", "type": "paragraph"},
+      {"verse": "12", "type": "heading", "text": "Tin-lành, mùi của sự sống và sự chết"},
+      {"verse": "12", "type": "paragraph"},
+      {"verse": "14", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Chức-vụ về Tin-lành hơn chức-vụ về luật-pháp"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "heading", "text": "Cái màn phủ trên Cựu-ước"},
+      {"verse": "12", "type": "paragraph"}
+    ],
+    "4": [
+      {"verse": "1", "type": "heading", "text": "Tin-lành che-khuất cho kẻ nầy tỏ ra cho kẻ khác"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "heading", "text": "Quyền-phép của đức-tin trong mọi sự thử-thách"},
+      {"verse": "7", "type": "paragraph"},
+      {"verse": "16", "type": "paragraph", "indent": 1}
+    ],
+    "5": [
+      {"verse": "1", "type": "heading", "text": "Chỗ ở tại trên trời"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "heading", "text": "Chức-vụ về sự giảng-hòa"},
+      {"verse": "11", "type": "paragraph"},
+      {"verse": "16", "type": "paragraph", "indent": 1}
+    ],
+    "6": [
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "poetry", "offset": 19, "anchor": "Ta đã nhậm", "indent": 1},
+      {"verse": "2", "type": "poetry", "offset": 62, "anchor": "Ta đã phù", "indent": 1},
+      {"verse": "2", "type": "paragraph", "offset": 101, "anchor": "Kìa, hiện nay", "indent": 1},
+      {"verse": "3", "type": "heading", "text": "Lòng trung-thành của Phao-lô trong những sự thử-thách về chức-vụ mình"},
+      {"verse": "3", "type": "paragraph"},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "heading", "text": "Đấng Christ và Bê-li-an"},
+      {"verse": "14", "type": "paragraph"},
+      {"verse": "17", "type": "poetry", "offset": 24, "anchor": "Hãy ra khỏi", "indent": 1},
+      {"verse": "17", "type": "poetry", "offset": 81, "anchor": "đừng đá động", "indent": 1},
+      {"verse": "17", "type": "poetry", "offset": 107, "anchor": "Thì ta sẽ", "indent": 1},
+      {"verse": "18", "type": "poetry"},
+      {"verse": "18", "type": "poetry", "offset": 25, "anchor": "Các ngươi làm", "indent": 1},
+      {"verse": "18", "type": "poetry", "offset": 60, "anchor": "Chúa Toàn năng", "indent": 1}
+    ],
+    "7": [
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "heading", "text": "Phao-lô được yên-ủi bởi người Cô-rinh-tô"},
+      {"verse": "2", "type": "paragraph"},
+      {"verse": "8", "type": "heading", "text": "Sự buồn-rầu theo ý Đức Chúa Trời"},
+      {"verse": "8", "type": "paragraph"},
+      {"verse": "12", "type": "paragraph", "indent": 1}
+    ],
+    "8": [
+      {"verse": "1", "type": "heading", "text": "Lòng rộng-rãi của người Ma-xê-đoan"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "heading", "text": "Khuyên phải cứu-giúp cho nhiều"},
+      {"verse": "7", "type": "paragraph"},
+      {"verse": "16", "type": "heading", "text": "Sai Tít đi và hai người anh em khác"},
+      {"verse": "16", "type": "paragraph"}
+    ],
+    "9": [
+      {"verse": "1", "type": "heading", "text": "Dịp-tiện về sự làm phước"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "poetry", "offset": 18, "anchor": "Người đã rải", "indent": 1},
+      {"verse": "9", "type": "poetry", "offset": 56, "anchor": "Sự công bình", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1}
+    ],
+    "10": [
+      {"verse": "1", "type": "heading", "text": "Dầu có mặt hay vắng, Phao-lô cũng cứ một mực"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "heading", "text": "Phần Phao-lô trong chức sứ-đồ"},
+      {"verse": "12", "type": "paragraph"}
+    ],
+    "11": [
+      {"verse": "1", "type": "heading", "text": "Chức sứ-đồ của Phao-lô sánh với chức sứ-đồ giả"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "heading", "text": "Việc làm và sự đau-đớn của Phao-lô"},
+      {"verse": "16", "type": "paragraph"},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "30", "type": "paragraph", "indent": 1}
+    ],
+    "12": [
+      {"verse": "1", "type": "heading", "text": "Sự tỏ ra cho Phao-lô"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "heading", "text": "Phao-lô khoe mình về những sự yếu-đuối"},
+      {"verse": "5", "type": "paragraph"},
+      {"verse": "11", "type": "heading", "text": "Lòng thanh-liêm của Phao-lô. — Sự lo-lắng"},
+      {"verse": "11", "type": "paragraph"},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1}
+    ],
+    "13": [
+      {"verse": "1", "type": "heading", "text": "Lời khuyên và chào"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

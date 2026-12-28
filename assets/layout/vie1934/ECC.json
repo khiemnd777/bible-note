@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "ECC",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Thế sự đều hư-không"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "paragraph", "indent": 1},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "heading", "text": "Sự hư-không của khôn-ngoan"},
+      {"verse": "12", "type": "paragraph"},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Sự vui-sướng, giàu-sang, và công-việc cũng đều hư-không"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Đức Chúa Trời định kỳ cho muôn vật"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1}
+    ],
+    "4": [
+      {"verse": "1", "type": "heading", "text": "Đời đầy-dẫy nỗi đau-đớn và sai-lầm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1}
+    ],
+    "5": [
+      {"verse": "1", "type": "heading", "text": "Khuyên về sự nhơn-từ và dùng của phải cách"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1}
+    ],
+    "6": [
+      {"verse": "1", "type": "heading", "text": "Của-cải mà người ta hưởng không đặng và sự ước-ao không chán, đều là hư-không"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1}
+    ],
+    "7": [
+      {"verse": "1", "type": "heading", "text": "Câu luận về đời khó-khăn, về sự khôn-ngoan và sự tiết-kiệm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "paragraph", "indent": 1},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "paragraph", "indent": 1},
+      {"verse": "27", "type": "paragraph", "indent": 1}
+    ],
+    "8": [
+      {"verse": "1", "type": "heading", "text": "Phải kính vua"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "heading", "text": "Trí loài người chẳng giải được các vấn-đề"},
+      {"verse": "11", "type": "paragraph"},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1}
+    ],
+    "9": [
+      {"verse": "1", "type": "heading", "text": "Dầu không hiểu đường-lối Đức Chúa Trời, người khôn vui lòng hưởng ơn Ngài ban cho"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "heading", "text": "Sự khôn-ngoan chẳng được phước luôn"},
+      {"verse": "11", "type": "paragraph"},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1}
+    ],
+    "10": [
+      {"verse": "1", "type": "heading", "text": "Các ý luận khác"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "paragraph", "indent": 1},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1}
+    ],
+    "11": [
+      {"verse": "1", "type": "heading", "text": "Khuyên làm phước và vui-vẻ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "offset": 134, "anchor": "Phàm việc gì", "indent": 1},
+      {"verse": "9", "type": "heading", "text": "Người trẻ tuổi phải hưởng các năm tươi-tốt mình trước khi già và chết, nhưng chớ quên Đức Chúa Trời"},
+      {"verse": "9", "type": "paragraph"},
+      {"verse": "10", "type": "paragraph", "indent": 1}
+    ],
+    "12": [
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

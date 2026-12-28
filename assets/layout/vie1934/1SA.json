@@ -1,0 +1,322 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "1SA",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Sa-mu-ên ra đời"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Bài ca của An-ne"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "1", "type": "poetry", "offset": 34, "anchor": "Đức Giê-hô-va khiến", "indent": 1},
+      {"verse": "1", "type": "poetry", "offset": 83, "anchor": "Và đỡ cho", "indent": 1},
+      {"verse": "1", "type": "poetry", "offset": 112, "anchor": "Miệng tôi thách", "indent": 1},
+      {"verse": "1", "type": "poetry", "offset": 150, "anchor": "Vì sự chửng", "indent": 1},
+      {"verse": "2", "type": "poetry"},
+      {"verse": "2", "type": "poetry", "offset": 34, "anchor": "Chẳng có Chúa", "indent": 1},
+      {"verse": "2", "type": "poetry", "offset": 67, "anchor": "Không có hòn", "indent": 1},
+      {"verse": "3", "type": "poetry"},
+      {"verse": "3", "type": "poetry", "offset": 35, "anchor": "Chớ để những", "indent": 1},
+      {"verse": "3", "type": "poetry", "offset": 88, "anchor": "Vì Giê-hô-va là", "indent": 1},
+      {"verse": "3", "type": "poetry", "offset": 139, "anchor": "Ngài cân nhắc", "indent": 1},
+      {"verse": "4", "type": "poetry"},
+      {"verse": "4", "type": "poetry", "offset": 32, "anchor": "Còn người yếu", "indent": 1},
+      {"verse": "5", "type": "poetry"},
+      {"verse": "5", "type": "poetry", "offset": 41, "anchor": "Và người xưa", "indent": 1},
+      {"verse": "5", "type": "poetry", "offset": 73, "anchor": "Người đàn bà", "indent": 1},
+      {"verse": "5", "type": "poetry", "offset": 116, "anchor": "Còn người có", "indent": 1},
+      {"verse": "6", "type": "poetry"},
+      {"verse": "6", "type": "poetry", "offset": 40, "anchor": "Ngài đem người", "indent": 1},
+      {"verse": "6", "type": "poetry", "offset": 68, "anchor": "Rồi khiến lại", "indent": 1},
+      {"verse": "7", "type": "poetry"},
+      {"verse": "7", "type": "poetry", "offset": 53, "anchor": "Ngài hạ người", "indent": 1},
+      {"verse": "7", "type": "poetry", "offset": 94, "anchor": "Đem kẻ khốn", "indent": 1},
+      {"verse": "7", "type": "poetry", "offset": 128, "anchor": "Và rút người", "indent": 1},
+      {"verse": "7", "type": "poetry", "offset": 171, "anchor": "Đặng để họ", "indent": 1},
+      {"verse": "7", "type": "poetry", "offset": 208, "anchor": "Cùng ban cho", "indent": 1},
+      {"verse": "8", "type": "poetry"},
+      {"verse": "8", "type": "poetry", "offset": 48, "anchor": "Ngài đã đặt", "indent": 1},
+      {"verse": "9", "type": "poetry"},
+      {"verse": "9", "type": "poetry", "offset": 46, "anchor": "Còn những kẻ", "indent": 1},
+      {"verse": "9", "type": "poetry", "offset": 88, "anchor": "Vì chẳng do", "indent": 1},
+      {"verse": "10", "type": "poetry"},
+      {"verse": "10", "type": "poetry", "offset": 46, "anchor": "Từ trên trời", "indent": 1},
+      {"verse": "10", "type": "poetry", "offset": 104, "anchor": "Ngài sẽ đoán", "indent": 1},
+      {"verse": "10", "type": "poetry", "offset": 141, "anchor": "Ban thế lực", "indent": 1},
+      {"verse": "10", "type": "poetry", "offset": 167, "anchor": "Và làm cho", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "heading", "text": "Việc bậy-bạ của hai con trai Hê-li"},
+      {"verse": "12", "type": "paragraph"},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "27", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Đức Chúa Trời gọi Sa-mu-ên"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1}
+    ],
+    "4": [
+      {"verse": "1", "type": "heading", "text": "Dân Phi-li-tin chiếm lấy hòm giao-ước.— Sự chết của Hê-li và hai con trai người"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1}
+    ],
+    "5": [
+      {"verse": "1", "type": "heading", "text": "Hòm giao-ước ở nơi dân Phi-li-tin"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "10", "type": "paragraph", "indent": 1}
+    ],
+    "6": [
+      {"verse": "1", "type": "heading", "text": "Sự gởi hòm giao-ước về"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1}
+    ],
+    "7": [
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "heading", "text": "Dân Phi-li-tin bị bại trận tại Ê-bên-Ê-xe. — Sa-mu-ên làm quan xét trong Y-sơ-ra-ên"},
+      {"verse": "2", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1}
+    ],
+    "8": [
+      {"verse": "1", "type": "heading", "text": "Dân Y-sơ-ra-ên cầu-xin một vua"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1}
+    ],
+    "9": [
+      {"verse": "1", "type": "heading", "text": "Sa-mu-ên xức dầu cho Sau-lơ làm vua"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "paragraph", "indent": 1}
+    ],
+    "10": [
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "heading", "text": "Sự bỏ thăm cử Sau-lơ làm vua"},
+      {"verse": "17", "type": "paragraph"},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "paragraph", "indent": 1}
+    ],
+    "11": [
+      {"verse": "1", "type": "heading", "text": "Sự giải-cứu Gia-be. — Sự nhận-biết Sau-lơ làm vua"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1}
+    ],
+    "12": [
+      {"verse": "1", "type": "heading", "text": "Sa-mu-ên hồi-hưu"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1}
+    ],
+    "13": [
+      {"verse": "1", "type": "heading", "text": "Lỗi thứ nhứt của Sau-lơ: sự dâng của-lễ thiêu"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1}
+    ],
+    "14": [
+      {"verse": "1", "type": "heading", "text": "Công-sự lớn của Giô-na-than. — Lời thề của Sau-lơ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1},
+      {"verse": "31", "type": "paragraph", "indent": 1},
+      {"verse": "36", "type": "paragraph", "indent": 1},
+      {"verse": "47", "type": "paragraph", "indent": 1},
+      {"verse": "49", "type": "paragraph", "indent": 1}
+    ],
+    "15": [
+      {"verse": "1", "type": "heading", "text": "Lỗi thứ nhì của Sau-lơ phạm sau khi thắng A-ma-léc"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1},
+      {"verse": "32", "type": "paragraph", "indent": 1},
+      {"verse": "34", "type": "paragraph", "indent": 1}
+    ],
+    "16": [
+      {"verse": "1", "type": "heading", "text": "Sa-mu-ên xức dầu cho Đa-vít. — Sau-lơ đòi Đa-vít đến cùng mình"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "offset": 118, "anchor": "Sa-mu-ên đứng dậy", "indent": 1}
+    ],
+    "17": [
+      {"verse": "1", "type": "heading", "text": "Đa-vít thắng Gô-li-át"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "26", "type": "paragraph", "indent": 1},
+      {"verse": "31", "type": "paragraph", "indent": 1},
+      {"verse": "38", "type": "paragraph", "indent": 1},
+      {"verse": "41", "type": "paragraph", "indent": 1},
+      {"verse": "48", "type": "paragraph", "indent": 1},
+      {"verse": "52", "type": "paragraph", "indent": 1},
+      {"verse": "55", "type": "paragraph", "indent": 1}
+    ],
+    "18": [
+      {"verse": "1", "type": "heading", "text": "Giô-na-than và Đa-vít kết bạn. — Lòng ganh-ghét của Sau-lơ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "poetry", "offset": 35, "anchor": "Sau-lơ giết hàng", "indent": 1},
+      {"verse": "7", "type": "poetry", "offset": 58, "anchor": "Còn Đa-vít giết", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "26", "type": "paragraph", "indent": 1},
+      {"verse": "30", "type": "paragraph", "indent": 1}
+    ],
+    "19": [
+      {"verse": "1", "type": "heading", "text": "Đa-vít chạy trốn"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1}
+    ],
+    "20": [
+      {"verse": "1", "type": "heading", "text": "Đa-vít và Giô-na-than kết ước"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1},
+      {"verse": "30", "type": "paragraph", "indent": 1},
+      {"verse": "35", "type": "paragraph", "indent": 1},
+      {"verse": "42", "type": "paragraph", "offset": 209, "anchor": "20-43 Vậy, Đa-vít", "indent": 1}
+    ],
+    "21": [
+      {"verse": "1", "type": "heading", "text": "Đa-vít ở tại Nóp và tại Gát"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "poetry", "offset": 143, "anchor": "“Sau-lơ giết hàng", "indent": 1},
+      {"verse": "11", "type": "poetry", "offset": 167, "anchor": "Còn Đa-vít giết", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1}
+    ],
+    "22": [
+      {"verse": "1", "type": "heading", "text": "Đa-vít ở hang đá A-đu-lam và trong xứ Mô-áp.— Sau-lơ truyền giết những thầy tế-lễ và dân thành Nóp"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1}
+    ],
+    "23": [
+      {"verse": "1", "type": "heading", "text": "Đa-vít ở Kê-i-la, cùng trong đồng vắng Xíp và Ma-ôn"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "paragraph", "indent": 1},
+      {"verse": "29", "type": "heading", "text": "Đa-vít ở trong hang đá Ên-ghê-đi"},
+      {"verse": "29", "type": "paragraph"}
+    ],
+    "24": [
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1}
+    ],
+    "25": [
+      {"verse": "1", "type": "heading", "text": "Đa-vít và Na-banh"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1},
+      {"verse": "26", "type": "paragraph", "indent": 1},
+      {"verse": "32", "type": "paragraph", "indent": 1},
+      {"verse": "35", "type": "paragraph", "indent": 1},
+      {"verse": "36", "type": "paragraph", "indent": 1},
+      {"verse": "39", "type": "paragraph", "offset": 236, "anchor": "Đoạn, Đa-vít sai", "indent": 1}
+    ],
+    "26": [
+      {"verse": "1", "type": "heading", "text": "Đa-vít lại kiều-ngụ tại Xíp"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "offset": 75, "anchor": "Đa-vít ở trong", "indent": 1},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1}
+    ],
+    "27": [
+      {"verse": "1", "type": "heading", "text": "Đa-vít tại Xiếc-lác"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "offset": 140, "anchor": "Trọn lúc Đa-vít", "indent": 1}
+    ],
+    "28": [
+      {"verse": "1", "type": "heading", "text": "Sau-lơ cầu bà-bóng ở Ên-đô-rơ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1}
+    ],
+    "29": [
+      {"verse": "1", "type": "heading", "text": "Đa-vít bị đuổi khỏi đạo-binh Phi-li-tin"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "poetry", "offset": 70, "anchor": "Sau-lơ giết hàng", "indent": 1},
+      {"verse": "5", "type": "poetry", "offset": 93, "anchor": "Còn Đa-vít giết", "indent": 1},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1}
+    ],
+    "30": [
+      {"verse": "1", "type": "heading", "text": "Đa-vít đánh bại dân A-ma-léc"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1},
+      {"verse": "26", "type": "paragraph", "indent": 1}
+    ],
+    "31": [
+      {"verse": "1", "type": "heading", "text": "Dân Y-sơ-ra-ên bị bại trận. — Sau-lơ qua đời"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

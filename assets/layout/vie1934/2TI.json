@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "2TI",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Lời đạt và chào-thăm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "heading", "text": "Lòng yêu-thương của Phao-lô đối với Ti-mô-thê"},
+      {"verse": "3", "type": "paragraph"},
+      {"verse": "6", "type": "heading", "text": "Khuyên về sự bền-đỗ"},
+      {"verse": "6", "type": "paragraph"},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Sự lao-khổ và nguy-hiểm của chức-vụ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "heading", "text": "Sự cãi-lẫy về lời nói và tình-dục trai-trẻ"},
+      {"verse": "14", "type": "paragraph"},
+      {"verse": "22", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Nói tiên-tri về sự luân-lý bại-hoại"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "heading", "text": "Lời khuyên Ti-mô-thê về Kinh-thánh"},
+      {"verse": "14", "type": "paragraph"}
+    ],
+    "4": [
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "heading", "text": "Phao-lô gần qua đời"},
+      {"verse": "6", "type": "paragraph"},
+      {"verse": "9", "type": "heading", "text": "Các sự thông-báo khác"},
+      {"verse": "9", "type": "paragraph"},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

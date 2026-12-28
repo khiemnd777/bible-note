@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "3JN",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Lời đạt"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "heading", "text": "Lòng tin-kính và nhơn-từ của Gai-út"},
+      {"verse": "2", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "heading", "text": "Đi-ô-trép và Đê-mê-triu. — Lời chào-thăm"},
+      {"verse": "9", "type": "paragraph"},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

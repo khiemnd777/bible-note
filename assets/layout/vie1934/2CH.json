@@ -1,0 +1,322 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "2CH",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Sa-lô-môn dâng của-lễ tại Ga-ba-ôn"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Sắm-sửa cất đền-thờ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Sự xây-cất đền-thờ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1}
+    ],
+    "4": [
+      {"verse": "1", "type": "heading", "text": "Bàn-thờ đồng. — Cái biển đúc"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "offset": 44, "anchor": "Hu-ram làm xong", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1}
+    ],
+    "5": [
+      {"verse": "1", "type": "heading", "text": "Thỉnh hòm giao-ước vào trong đền-thờ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1}
+    ],
+    "6": [
+      {"verse": "1", "type": "heading", "text": "Lễ khánh-thành đền-thờ, và bài cầu-nguyện của Sa-lô-môn"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1},
+      {"verse": "26", "type": "paragraph", "indent": 1},
+      {"verse": "32", "type": "paragraph", "indent": 1},
+      {"verse": "34", "type": "paragraph", "indent": 1},
+      {"verse": "36", "type": "paragraph", "indent": 1},
+      {"verse": "40", "type": "paragraph", "indent": 1}
+    ],
+    "7": [
+      {"verse": "1", "type": "heading", "text": "Các của tế-lễ về sự khánh-thành đền-thờ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1}
+    ],
+    "8": [
+      {"verse": "1", "type": "heading", "text": "Sa-lô-môn xây các thành"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1}
+    ],
+    "9": [
+      {"verse": "1", "type": "heading", "text": "Nữ-vương nước Sê-ba đến viếng Sa-lô-môn"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "heading", "text": "Sự giàu-có của Sa-lô-môn"},
+      {"verse": "13", "type": "paragraph"},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "29", "type": "heading", "text": "Sa-lô-môn qua đời"},
+      {"verse": "29", "type": "paragraph"}
+    ],
+    "10": [
+      {"verse": "1", "type": "heading", "text": "Phe-đảng mười chi-phái"},
+      {"verse": "1", "type": "paragraph"}
+    ],
+    "11": [
+      {"verse": "1", "type": "heading", "text": "Đức Chúa Trời cấm Rô-bô-am chinh-chiến với Y-sơ-ra-ên"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "heading", "text": "Việc cai-trị của Rô-bô-am"},
+      {"verse": "5", "type": "paragraph"},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1}
+    ],
+    "12": [
+      {"verse": "1", "type": "heading", "text": "Rô-bô-am bỏ luật-pháp của Đức Chúa Trời. — Si-sắc xâm-phạm nước Giu-đa"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "heading", "text": "Rô-bô-am qua đời"},
+      {"verse": "13", "type": "paragraph"},
+      {"verse": "15", "type": "paragraph", "indent": 1}
+    ],
+    "13": [
+      {"verse": "1", "type": "heading", "text": "A-bi-gia, con trai Rô-bô-am, làm vua Giu-đa. — Người thắng Giê-rô-bô-am, vua Y-sơ-ra-ên"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1}
+    ],
+    "14": [
+      {"verse": "1", "type": "heading", "text": "Sự nhân-đức của A-sa, con trai A-bi-gia"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "heading", "text": "A-sa thắng quân Ê-thi-ô-bi"},
+      {"verse": "8", "type": "paragraph"},
+      {"verse": "9", "type": "paragraph", "indent": 1}
+    ],
+    "15": [
+      {"verse": "1", "type": "heading", "text": "A-sa trừ-bỏ sự thờ hình-tượng"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1}
+    ],
+    "16": [
+      {"verse": "1", "type": "heading", "text": "A-sa, có dân Sy-ri giúp-đỡ, ngăn-cản Ba-ê-sa xây thành Ra-ma"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1}
+    ],
+    "17": [
+      {"verse": "1", "type": "heading", "text": "Sự nhân-đức của Giô-sa-phát.— Nước người được hưng-thạnh"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1}
+    ],
+    "18": [
+      {"verse": "1", "type": "heading", "text": "Giô-sa-phát và A-háp trẩy đi chinh-chiến dân Sy-ri"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "28", "type": "paragraph", "indent": 1},
+      {"verse": "33", "type": "paragraph", "indent": 1}
+    ],
+    "19": [
+      {"verse": "1", "type": "heading", "text": "Tiên-tri Giê-hu quở-trách Giô-sa-phát"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "heading", "text": "Sự sửa lại của Giô-sa-phát"},
+      {"verse": "4", "type": "paragraph"}
+    ],
+    "20": [
+      {"verse": "1", "type": "heading", "text": "Dân Mô-áp và đồng-minh chúng nó xông đánh Giô-sa-phát"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "heading", "text": "Lời cầu-nguyện của Giô-sa-phát"},
+      {"verse": "5", "type": "paragraph"},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "heading", "text": "Giô-sa-phát được thắng"},
+      {"verse": "20", "type": "paragraph"},
+      {"verse": "31", "type": "paragraph", "indent": 1},
+      {"verse": "35", "type": "paragraph", "indent": 1}
+    ],
+    "21": [
+      {"verse": "1", "type": "heading", "text": "Giô-ram cai-trị. — Sự bất-nhân của người. — Người bị hình-phạt."},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1}
+    ],
+    "22": [
+      {"verse": "1", "type": "heading", "text": "A-cha-xia, con trai của Giô-ram, vua Giu-đa, bị Giê-hu giết"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "10", "type": "heading", "text": "Nhà A-cha-xia bị A-tha-li diệt: chỉ một mình Giô-ách thoát khỏi"},
+      {"verse": "10", "type": "paragraph"}
+    ],
+    "23": [
+      {"verse": "1", "type": "heading", "text": "Giê-hô-gia-đa lập Giô-ách, con trai Giô-ram, làm vua Giu-đa"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "heading", "text": "Giê-hô-gia-đa lập lại việc thờ-phượng Đức Chúa Trời"},
+      {"verse": "16", "type": "paragraph"}
+    ],
+    "24": [
+      {"verse": "1", "type": "heading", "text": "Giô-ách truyền sửa lại đền-thờ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "heading", "text": "Giê-hô-gia-đa qua đời"},
+      {"verse": "15", "type": "paragraph"},
+      {"verse": "17", "type": "heading", "text": "Giô-ách phạm tội thờ hình-tượng"},
+      {"verse": "17", "type": "paragraph"},
+      {"verse": "23", "type": "heading", "text": "Dân Sy-ri cướp-phá Giê-ru-sa-lem.— Giô-ách bị giết"},
+      {"verse": "23", "type": "paragraph"},
+      {"verse": "25", "type": "paragraph", "indent": 1}
+    ],
+    "25": [
+      {"verse": "1", "type": "heading", "text": "A-ma-xia, con trai Giô-ách, làm vua Giu-đa"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "heading", "text": "A-ma-xia bị thua Giô-ách, vua Y-sơ-ra-ên"},
+      {"verse": "17", "type": "paragraph"},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "heading", "text": "A-ma-xia bị phản thần giết"},
+      {"verse": "25", "type": "paragraph"}
+    ],
+    "26": [
+      {"verse": "1", "type": "heading", "text": "Ô-xia cai-trị được vinh-hiển"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "heading", "text": "Ô-xia bị bịnh phung"},
+      {"verse": "16", "type": "paragraph"},
+      {"verse": "22", "type": "heading", "text": "Ô-xia băng-hà"},
+      {"verse": "22", "type": "paragraph"}
+    ],
+    "27": [
+      {"verse": "1", "type": "heading", "text": "Giô-tham, con trai của Ô-xia, làm vua"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1}
+    ],
+    "28": [
+      {"verse": "1", "type": "heading", "text": "A-cha buông mình theo sự thờ hình-tượng"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "heading", "text": "Dân Sy-ri và dân Y-sơ-ra-ên đánh A-cha."},
+      {"verse": "5", "type": "paragraph"},
+      {"verse": "9", "type": "heading", "text": "Có một đấng tiên-tri đến cản-ngăn ý của dân Y-sơ-ra-ên"},
+      {"verse": "9", "type": "paragraph"},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "heading", "text": "A-cha cầu-xin vua A-si-ri tiếp-cứu mình, vua ấy hiếp-chế người"},
+      {"verse": "16", "type": "paragraph"},
+      {"verse": "22", "type": "heading", "text": "A-cha qua đời"},
+      {"verse": "22", "type": "paragraph"},
+      {"verse": "26", "type": "paragraph", "indent": 1}
+    ],
+    "29": [
+      {"verse": "1", "type": "heading", "text": "Ê-xê-chia lập lại cuộc thờ-phượng Đức Chúa Trời chân-thật"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "heading", "text": "Dân Lê-vi dọn sạch-sẽ bàn-thờ"},
+      {"verse": "12", "type": "paragraph"},
+      {"verse": "20", "type": "heading", "text": "Ê-xê-chia dâng của-lễ"},
+      {"verse": "20", "type": "paragraph"},
+      {"verse": "25", "type": "paragraph", "indent": 1},
+      {"verse": "31", "type": "paragraph", "indent": 1}
+    ],
+    "30": [
+      {"verse": "1", "type": "heading", "text": "Ê-xê-chia truyền lịnh giữ lễ Vượt-qua"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1}
+    ],
+    "31": [
+      {"verse": "1", "type": "heading", "text": "Ê-xê-chia lập lại ban-thứ và phần-việc của người Lê-vi"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1}
+    ],
+    "32": [
+      {"verse": "1", "type": "heading", "text": "Đạo-quân San-chê-ríp vây thành Giê-ru-sa-lem"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "heading", "text": "Hủy-diệt đạo-binh San-chê-ríp. — Ê-xê-chia đau và được chữa lành. — Người băng-hà"},
+      {"verse": "20", "type": "paragraph"},
+      {"verse": "24", "type": "paragraph", "indent": 1},
+      {"verse": "27", "type": "paragraph", "indent": 1}
+    ],
+    "33": [
+      {"verse": "1", "type": "heading", "text": "Sự thờ tà-thần của Ma-na-se"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "10", "type": "heading", "text": "Ma-na-se bị dẫn qua Ba-by-lôn. — Người trở về, phá-hủy các hình-tượng. — Người băng-hà"},
+      {"verse": "10", "type": "paragraph"},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "heading", "text": "Sự thờ tà-thần của A-môn.— Người bị giết"},
+      {"verse": "21", "type": "paragraph"}
+    ],
+    "34": [
+      {"verse": "1", "type": "heading", "text": "Lòng nhân-đức của Giô-si-a.— Người trừ sự thờ hình-tượng, và sửa-sang đền-thờ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "heading", "text": "Tìm lại được sách luật-pháp"},
+      {"verse": "14", "type": "paragraph"},
+      {"verse": "22", "type": "heading", "text": "Nữ tiên-tri Hun-đa"},
+      {"verse": "22", "type": "paragraph"},
+      {"verse": "29", "type": "paragraph", "indent": 1}
+    ],
+    "35": [
+      {"verse": "1", "type": "heading", "text": "Giô-si-a giữ lễ Vượt-qua trọng-thể"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "heading", "text": "Giô-si-a băng-hà"},
+      {"verse": "20", "type": "paragraph"},
+      {"verse": "26", "type": "paragraph", "indent": 1}
+    ],
+    "36": [
+      {"verse": "1", "type": "heading", "text": "Giô-a-cha làm vua Giu-đa, bị Pha-ra-ôn truất ngôi, dẫn qua xứ Ê-díp-tô"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "5", "type": "heading", "text": "Giê-hô-gia-kim bị đày qua Ba-by-lôn"},
+      {"verse": "5", "type": "paragraph"},
+      {"verse": "9", "type": "heading", "text": "Giê-hô-gia-kin cai-trị ba tháng. — Người bị đày qua Ba-by-lôn"},
+      {"verse": "9", "type": "paragraph"},
+      {"verse": "11", "type": "heading", "text": "Sê-đê-kia phản-nghịch cùng Nê-bu-cát-nết-sa"},
+      {"verse": "11", "type": "paragraph"},
+      {"verse": "17", "type": "heading", "text": "Nê-bu-cát-nết-sa phá-hủy Giê-ru-sa-lem, bắt dân-sự dẫn qua Ba-by-lôn"},
+      {"verse": "17", "type": "paragraph"},
+      {"verse": "22", "type": "heading", "text": "Vua Si-ru ra chiếu-chỉ tha cho dân-sự về"},
+      {"verse": "22", "type": "paragraph"}
+    ]
+  }
+}

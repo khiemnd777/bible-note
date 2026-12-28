@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "OBA",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Lời tiên-tri về sự Ê-đôm đổ-nát"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "1", "type": "paragraph", "offset": 26, "anchor": "Chúa Giê-hô-va phán", "indent": 1},
+      {"verse": "2", "type": "paragraph", "indent": 1},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

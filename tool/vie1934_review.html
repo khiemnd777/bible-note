@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Đối chiếu văn bản VIE1934 · G3</title>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+:root{font-family:system-ui,sans-serif;background:#f6f6ef;color:#23372e;--ink:#234a3a;--line:#d8ded4;--small:#52645a;--white:#fffefa}
+body{margin:0}main{max-width:1140px;margin:auto;padding:36px 28px 80px}
+h1,h2,.verse{font-family:Georgia,"Times New Roman",serif}h1{font-size:clamp(30px,4.4vw,48px);letter-spacing:-.025em;line-height:1.14;margin:10px 0 12px}
+h2{font-size:23px;line-height:1.3;margin:0}p{line-height:1.55;margin:8px 0}a{color:#255f4a;text-underline-offset:3px}
+.mini{font-size:12px;font-weight:740;letter-spacing:.11em;text-transform:uppercase;color:#4d694e}
+.subtle,small,details{font-size:14px;line-height:1.5;color:var(--small)}
+details{padding:9px 0 18px}summary{cursor:pointer;font-weight:600;color:var(--ink)}details p{max-width:90ch}
+label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;min-width:0}
+select,input,button{font:inherit;font-size:14px;font-weight:500;max-width:100%;border:1px solid #becabf;background:white;color:#223b2e;border-radius:8px;min-height:42px;padding:8px 11px}
+button,select{cursor:pointer}button:hover{background:#eef4ec}button:disabled{opacity:.55;cursor:default}button.primary{background:var(--ink);color:white;border-color:transparent}
+:focus-visible{outline:3px solid #95732b;outline-offset:2px}
+#filters{display:grid;grid-template-columns:1.2fr 1fr 1.15fr 1.25fr;gap:12px;padding:17px 0;border-block:1px solid var(--line);margin-top:8px}
+.bar{display:flex;align-items:center;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.controls{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+#notice{font-size:13px;color:#704725}#notice:empty{display:none}
+#status{font-size:14px;margin:18px 0}
+article{background:var(--white);border:1px solid var(--line);border-radius:13px;margin:0 0 17px;overflow:hidden}
+.head{padding:17px 20px 12px}.head small{font-size:13px}.head .controls{gap:6px;margin:10px 0 0}
+.badge{font-size:12px;border:1px solid #d8e0d6;background:#eff3eb;border-radius:6px;padding:4px 8px;font-weight:560;color:#3a5848}
+.p1{color:#8a3829;background:#ffebe4;border-color:#f2c3b7}.scan{color:#12594f;background:#e1f1ea}
+.note{font-size:15px;margin:0;padding:0 20px 15px}
+.sides{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+section{min-width:0;padding:18px 20px}section+section{border-left:1px solid var(--line)}
+section .mini{letter-spacing:.065em;font-size:11px}section .bar{gap:4px}section a{font-size:13px}
+.verse{margin:10px 0 0;font-size:20px;line-height:1.65;overflow-wrap:anywhere;color:#222923}
+mark{color:inherit;border-radius:3px;background:#ffdfcc;box-shadow:inset 0 -2px #b94a27}
+section+section mark,mark.right{background:#d6edda;box-shadow:inset 0 -2px #34855d}
+.gap{border-left:3px solid #ad471b;margin-inline:2px}section+section .gap{border-color:#3d7f50}
+footer{padding:15px 0;font-size:13px;color:var(--small);line-height:1.7;overflow-wrap:anywhere}
+@media(max-width:810px){main{padding:22px 15px 48px}#filters{grid-template-columns:1fr 1fr}.sides{grid-template-columns:1fr}section+section{border-left:0;border-top:1px solid var(--line)}.head,section{padding:15px}.note{padding:0 15px 14px}.verse{font-size:19px}.head select{width:100%}}
+@media(max-width:480px){#filters{grid-template-columns:1fr}#filters label{gap:3px}.head,.note,section{padding-inline:13px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="mini">Ghi Chú Kinh Thánh &nbsp; / &nbsp; Kiểm toán G3</div>
+<h1>Đối chiếu văn bản VIE1934</h1>
+<p id="intro"></p>
+<p class="subtle">So <mark>văn bản ứng dụng</mark> với <mark class="right">bản chép 1925</mark>. Vạch đứng đánh dấu vị trí có thêm chữ ở phía đối diện. Mọi ý kiến chỉ dùng để duyệt, chưa sửa văn bản.</p>
+<details><summary>Phạm vi, nguồn và cách đọc kết quả</summary>
+<p id="coverage"></p>
+<p>So từng từ, giữ dấu tiếng Việt, bỏ qua hoa thường, dấu câu và cách dùng gạch nối. Kiểm tra riêng dấu hiệu lỗi mã hóa, ký tự lặp và số câu nằm trong văn bản. Một mục có thể mang nhiều nhãn. Mục có nhiều câu chỉ xác định khác biệt trên cả nhóm.</p>
+<p>Ưu tiên 1 gồm những đoạn chênh từ ba đơn vị chữ, từ phủ định, ký tự lặp bất thường và các trường hợp đã chọn để đọc kỹ. Ưu tiên 2 gồm các chênh lệch ngắn về số chữ và dấu hiệu mã hóa. Ưu tiên 3 gồm các cách viết khác. Ưu tiên 4 gồm biến thể thường gặp và các mục cần đối chiếu cấu trúc.</p>
+<p>Nhãn “Đã xem ảnh” chỉ áp dụng cho cụm được ghi chú. Ảnh quét thuộc ấn bản 1925. Khi hai bản khác nhau, cần đối chiếu ấn bản đích trước khi sửa. Nội dung bản chép được ghép từ các dòng, đã bỏ định dạng và xử lý chú thích riêng. Liên kết mở trang bắt đầu của câu trong bản chép. Cần mạng để xem trực tiếp các trang nguồn.</p>
+<p>Danh sách chỉ ghi ý kiến duyệt trong trình duyệt này. Hãy tải tệp ý kiến để giữ bản sao. Mọi thay đổi văn bản trong ứng dụng đều cần phê duyệt riêng.</p>
+</details>
+</header>
+<div class="bar">
+ <div class="controls"><button id="first" class="primary">Xem ưu tiên 1</button><button id="all">Tất cả mục</button></div>
+ <div class="controls"><span id="count" class="subtle"></span><button id="save" disabled>Tải ý kiến duyệt</button></div>
+</div>
+<p id="notice" role="alert"></p>
+<div id="filters">
+<label>Tìm câu hoặc cụm chữ<input type="search" id="search" placeholder="VD  1KI 11:2, Gióp, Aáy"></label>
+<label>Sách<select id="book"><option value="">Tất cả sách</option></select></label>
+<label>Nhóm ưu tiên<select id="priority"><option value="">Mọi mức</option></select></label>
+<label>Dấu hiệu<select id="tag"><option value="">Tất cả dấu hiệu</option></select></label>
+</div>
+<div class="bar" id="status"><span role="status" id="found"></span>
+<select id="state" aria-label="Lọc ý kiến"><option value="">Mọi ý kiến</option></select></div>
+<div id="list"></div>
+<div class="bar" id="pages"><button id="prev">← Trang trước</button><span id="index"></span><button id="next">Trang sau →</button></div>
+<footer>
+Nguồn văn bản <a href="https://ebible.org/details.php?id=vie1934">eBible VIE1934</a>.
+Đối chiếu từ <a href="https://vi.wikisource.org/wiki/Kinh_Thánh_Cựu_Ước_và_Tân_Ước_1925">Kinh Thánh 1925</a> do các thành viên Wikisource tiếng Việt chép lại, bản dữ liệu 01/12/2026. Phần trích và chuyển thể được chia sẻ theo <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+Ghi công qua lịch sử trang, gồm Tranminh360, Lcsnes, Baokhang48812002 và AdrikIvanov.
+<div id="revision"></div>
+</footer>
+</main>
+<script id="data" type="application/json"><!--AUDIT_DATA--></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {revision,snapshot,stats,labels,totals,books,priorities,rows}=JSON.parse($('data').textContent);
+const fmt=n=>n.toLocaleString('vi-VN');
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('đ','d');
+const choice=['Chưa xem','Giữ VIE1934','Đề nghị sửa','Cần tra thêm'];
+const draftKey='vie1934-g3-'+revision+'-'+snapshot;
+const draft=new Map();
+let page=0, filtered=[];
+const size=12;
+const el=(tag,text,cl='')=>{
+  const node=document.createElement(tag);
+  if (text) node.textContent=text;
+  if (cl) node.className=cl;
+  return node;
+};
+function sourceLink(text,href){
+  const a=el('a',text);
+  a.href=href; a.target='_blank'; a.rel='noopener noreferrer';
+  return a;
+}
+function option(control,label,value){control.add(new Option(label,String(value)))}
+function noStorage(){$('notice').textContent='Trình duyệt không lưu được bản nháp. Hãy tải ý kiến trước khi đóng trang.'}
+try {
+  const saved=JSON.parse(localStorage.getItem(draftKey)||'{}');
+  for (const r of rows) if(Number.isInteger(saved[r.id]) && saved[r.id]>0 && saved[r.id]<choice.length) draft.set(r.id,saved[r.id]);
+} catch {noStorage()}
+$('intro').textContent=fmt(stats.verses)+' câu đã kiểm tra · '+fmt(stats.changed)+' mục khác chữ · '+priorities[1]+' mục ưu tiên xem trước';
+$('coverage').textContent=fmt(stats.verses)+' câu thuộc '+Object.keys(books).length+' sách và '+fmt(stats.chapters)+' chương. '+totals.group+' nhóm gồm '+stats.groupVerses+' câu được so chung, tạo thành '+fmt(stats.units)+' đơn vị đối chiếu. '+stats.note+' câu nằm trong chú thích, '+stats.mixed+' câu kết hợp thân bài và chú thích. Danh sách gồm '+fmt(rows.length)+' mục, trong đó '+fmt(rows.length-stats.changed)+' mục chỉ có dấu hiệu về cấu trúc.';
+$('revision').textContent='SHA-256 VIE1934 · '+revision;
+for(const [code,book] of Object.entries(books))option($('book'),book.name+' · '+code,code);
+for(const [level,n] of Object.entries(priorities))option($('priority'),'Ưu tiên '+level+' · '+fmt(n),level);
+option($('tag'),'Đã xem ảnh · '+rows.filter(r=>r.scan).length,'scan');
+for(const [key,label] of Object.entries(labels))option($('tag'),label+' · '+fmt(totals[key]),key);
+choice.forEach((label,i)=>option($('state'),label,i));
+for(const row of rows){
+  row.code=row.id.split(' ')[0];
+  row.title=books[row.code].name+' '+row.refs[0]+(row.refs.length>1?' – '+row.refs.at(-1):'');
+  const refs=row.refs.map(x=>row.code+' '+x+' '+books[row.code].name+' '+x).join(' ');
+  row.keys=row.refs.flatMap(x=>[fold(row.code+' '+x),fold(books[row.code].name+' '+x)]);
+  row.search=fold(refs+' '+row.a+' '+row.b);
+}
+function updateCount(){
+  $('count').textContent=fmt(draft.size)+' mục có ý kiến';
+  $('save').disabled=draft.size===0;
+}
+function paint(text,ranges){
+  const p=el('p',null,'verse'), chars=Array.from(text);
+  let offset=0;
+  for(const [i,j] of ranges.sort((a,b)=>a[0]-b[0]||b[1]-a[1])){
+    if(j<offset || (i<offset && j===offset))continue;
+    if(i>offset)p.append(chars.slice(offset,i).join(''));
+    if(i===j){
+      const gap=el('span',null,'gap');
+      gap.title='Vị trí cụm từ chỉ có ở phía đối chiếu';p.append(gap);
+    }else p.append(el('mark',chars.slice(Math.max(i,offset),j).join('')));
+    offset=j;
+  }
+  p.append(chars.slice(offset).join(''));
+  return p;
+}
+function side(row,index){
+  const a=index===0,section=el('section'),head=el('div',null,'bar');
+  const origin={note:'Chú thích',mixed:'Thân bài và chú thích',body:'Bản chép'};
+  head.append(el('span',a?'VIE1934 · '+row.id:origin[row.origin]+' 1925 · '+row.printed,'mini'));
+  if(a){
+    const chapter=row.refs[0].split(':')[0].padStart(row.code==='PSA'?3:2,'0');
+    head.append(sourceLink('eBible ↗','https://ebible.org/vie1934/'+row.code+chapter+'.htm'));
+  }else{
+    head.append(sourceLink('Trang '+row.page+' ↗','https://vi.wikisource.org/wiki/Trang:Kinh_Thanh_Cuu_Uoc_Va_Tan_Uoc_1925.pdf/'+row.page));
+    if(row.scan)head.append(sourceLink('Ảnh in ↗','https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Kinh_Thanh_Cuu_Uoc_Va_Tan_Uoc_1925.pdf/page'+row.page+'-1280px-Kinh_Thanh_Cuu_Uoc_Va_Tan_Uoc_1925.pdf.jpg'));
+    if(row.id==='1KI 11:1')head.append(sourceLink('Trang 424 ↗','https://vi.wikisource.org/wiki/Trang:Kinh_Thanh_Cuu_Uoc_Va_Tan_Uoc_1925.pdf/424'));
+  }
+  const ranges=row.diff.map(d=>d[index]);
+  if(a)ranges.push(...row.extra);
+  section.append(head,paint(a?row.a:row.b,ranges));
+  return section;
+}
+function card(row){
+  const article=el('article'),head=el('div',null,'head'),top=el('div',null,'bar'),badges=el('div',null,'controls');
+  const select=el('select');
+  select.setAttribute('aria-label','Ý kiến cho '+row.title);
+  choice.forEach((label,i)=>option(select,label,i));
+  select.value=draft.get(row.id)||0;
+  select.onchange=()=>{
+    if(+select.value)draft.set(row.id,+select.value);else draft.delete(row.id);
+    try{localStorage.setItem(draftKey,JSON.stringify(Object.fromEntries(draft)))}catch{noStorage()}
+    updateCount();
+    if($('state').value)filter(false);
+  };
+  top.append(el('h2',row.title),select);
+  badges.append(el('span','Ưu tiên '+row.priority,'badge p'+row.priority));
+  if(row.scan)badges.append(el('span','Đã xem ảnh','badge scan'));
+  for(const tag of row.tags)badges.append(el('span',labels[tag],'badge'));
+  head.append(top,badges);article.append(head);
+  if(row.note)article.append(el('p',row.note,'note'));
+  const sides=el('div',null,'sides');
+  sides.append(side(row,0),side(row,1));article.append(sides);
+  return article;
+}
+function show(){
+  const n=filtered.length, total=Math.ceil(n/size);
+  page=Math.max(0,Math.min(total-1,page));
+  $('found').textContent=n?fmt(page*size+1)+'–'+fmt(Math.min((page+1)*size,n))+' trong '+fmt(n)+' mục':'Không có mục nào khớp bộ lọc. Chọn “Tất cả mục” để tìm lại.';
+  $('list').replaceChildren(...filtered.slice(page*size,(page+1)*size).map(card));
+  $('pages').hidden=!n;
+  $('index').textContent=n?'Trang '+(page+1)+' / '+total:'';
+  $('prev').disabled=page===0;$('next').disabled=page+1>=total;
+}
+function filter(reset=true){
+  if(reset)page=0;
+  const q=fold($('search').value.trim()), b=$('book').value, t=$('tag').value, p=$('priority').value, state=$('state').value;
+  const exact=/\s\d+:\d+$/.test(q);
+  filtered=rows.filter(r=>(!b||b===r.code)&&(!p||+p===r.priority)
+    &&(!t||(t==='scan'?r.scan:r.tags.includes(t)))
+    &&(!q||(exact?r.keys.includes(q):r.search.includes(q)))
+    &&(!state||+state===(draft.get(r.id)||0)));
+  show();
+}
+function reset(p){
+  for(const id of ['book','search','tag','state'])$(id).value='';
+  $('priority').value=p;
+  filter();
+}
+$('all').onclick=()=>reset('');$('first').onclick=()=>reset('1');
+for(const id of ['book','tag','priority','state'])$(id).onchange=()=>filter();
+$('search').oninput=()=>filter();
+function move(delta){page+=delta;show();$('status').scrollIntoView()}
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+$('save').onclick=()=>{
+  const decisions=rows.filter(r=>draft.has(r.id)).map(r=>({id:r.id,refs:r.refs,opinion:choice[draft.get(r.id)],page:r.page}));
+  const blob=new Blob([JSON.stringify({revision,snapshot,decisions},null,2)],{type:'application/json'});
+  const link=el('a');link.href=URL.createObjectURL(blob);link.download='y-kien-vie1934-g3.json';
+  link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+};
+$('first').textContent='Xem '+priorities[1]+' mục ưu tiên 1';
+updateCount();reset('');
+</script>
+</body>
+</html>

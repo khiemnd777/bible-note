@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "EST",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Bữa tiệc-yến của A-suê-ru. — Bà hoàng-hậu Vả-thi bị để đi"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Bà Ê-xơ-tê được A-suê-ru chọn làm hoàng-hậu, tỏ cho người hay sự âm-mưu nghịch người"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Lòng kiêu-ngạo của Ha-man. — Người tìm giết Mạc-đô-chê. — Chiếu-chỉ ban-hành tuyệt diệt người Giu-đa"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1}
+    ],
+    "4": [
+      {"verse": "1", "type": "heading", "text": "Mạc-đô-chê cho bà Ê-xơ-tê hay, và khuyên bà hãy cầu ơn vua giùm cho dân Giu-đa"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1}
+    ],
+    "5": [
+      {"verse": "1", "type": "heading", "text": "Bà Ê-xơ-tê bày bữa-tiệc dâng cho vua và Ha-man. — Ha-man dựng trụ-hình toan giết Mạc-đô-chê"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1}
+    ],
+    "6": [
+      {"verse": "1", "type": "heading", "text": "Ha-nam bị sỉ-nhục tại trước mặt Mạc-đô-chê"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "12", "type": "paragraph", "indent": 1}
+    ],
+    "7": [
+      {"verse": "1", "type": "heading", "text": "Ê-xơ-tê bày tỏ cho A-suê-ru biết mưu của Ha-man. — Vua truyền xử treo hắn"},
+      {"verse": "1", "type": "paragraph"}
+    ],
+    "8": [
+      {"verse": "1", "type": "heading", "text": "Mạc-đô-chê được vinh-vang. — Chiếu-chỉ ban-hành cứu người Giu-đa"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1}
+    ],
+    "9": [
+      {"verse": "1", "type": "heading", "text": "Dân Giu-đa trả thù lại và thiết-lập lễ Phu-rim"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1},
+      {"verse": "26", "type": "paragraph", "indent": 1},
+      {"verse": "29", "type": "paragraph", "indent": 1}
+    ],
+    "10": [
+      {"verse": "1", "type": "heading", "text": "Lời khen-ngợi Mạc-đô-chê"},
+      {"verse": "1", "type": "paragraph"}
+    ]
+  }
+}

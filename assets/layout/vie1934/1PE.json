@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "1PE",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Lời đạt và chào-thăm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "heading", "text": "Sự trông-cậy của tín-đồ và sự thử-thách về đức-tin"},
+      {"verse": "3", "type": "paragraph"},
+      {"verse": "10", "type": "heading", "text": "Sự cứu-rỗi trong Đấng Christ bởi các đấng tiên-tri rao ra"},
+      {"verse": "10", "type": "paragraph"},
+      {"verse": "13", "type": "heading", "text": "Khuyên về sự thánh và tình yêu-thương"},
+      {"verse": "13", "type": "paragraph"},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "poetry", "offset": 4, "anchor": "Mọi xác thịt", "indent": 1},
+      {"verse": "24", "type": "poetry", "offset": 28, "anchor": "Mọi sự vinh", "indent": 1},
+      {"verse": "24", "type": "poetry", "offset": 67, "anchor": "Cỏ khô, hoa", "indent": 1},
+      {"verse": "25", "type": "poetry"},
+      {"verse": "25", "type": "paragraph", "offset": 32, "anchor": "Và lời đó", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Phải tin Đức Chúa Jêsus-Christ, là đá góc nhà"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "poetry", "offset": 34, "anchor": "Nầy, ta đặt", "indent": 1},
+      {"verse": "6", "type": "poetry", "offset": 95, "anchor": "Ai tin đến", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "poetry", "offset": 83, "anchor": "Hòn đá mà", "indent": 1},
+      {"verse": "7", "type": "poetry", "offset": 117, "anchor": "Bèn trở nên", "indent": 1},
+      {"verse": "7", "type": "paragraph", "offset": 141, "anchor": "là Đá gây", "indent": 1},
+      {"verse": "7", "type": "poetry", "offset": 144, "anchor": "Đá gây cho", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "heading", "text": "Giữ cho khỏi những sự ham-muốn xác-thịt"},
+      {"verse": "11", "type": "paragraph"},
+      {"verse": "13", "type": "heading", "text": "Bổn-phận đối với các bậc có quyền"},
+      {"verse": "13", "type": "paragraph"},
+      {"verse": "18", "type": "heading", "text": "Bổn-phận kẻ tôi-tớ"},
+      {"verse": "18", "type": "paragraph"},
+      {"verse": "21", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Bổn-phận vợ chồng"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "heading", "text": "Khuyên phải yêu-thương, hòa-bình, nhịn-nhục"},
+      {"verse": "8", "type": "paragraph"},
+      {"verse": "10", "type": "poetry", "offset": 4, "anchor": "Ai muốn yêu", "indent": 1},
+      {"verse": "10", "type": "poetry", "offset": 24, "anchor": "Và thấy ngày", "indent": 1},
+      {"verse": "10", "type": "poetry", "offset": 47, "anchor": "Thì phải giữ", "indent": 1},
+      {"verse": "10", "type": "poetry", "offset": 76, "anchor": "Đừng nói điều", "indent": 1},
+      {"verse": "11", "type": "poetry"},
+      {"verse": "11", "type": "poetry", "offset": 34, "anchor": "Tìm sự hòa", "indent": 1},
+      {"verse": "12", "type": "poetry"},
+      {"verse": "12", "type": "poetry", "offset": 40, "anchor": "Tai Ngài lắng", "indent": 1},
+      {"verse": "12", "type": "poetry", "offset": 81, "anchor": "Nhưng mặt Chúa", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1}
+    ],
+    "4": [
+      {"verse": "1", "type": "heading", "text": "Đừng ăn-ở theo tư-dục loài người nữa"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "heading", "text": "Về sự tỉnh-thức, yêu-thương, mau-lẹ của tín-đồ"},
+      {"verse": "7", "type": "paragraph"},
+      {"verse": "12", "type": "heading", "text": "Lời khuyên những kẻ chịu khổ vì làm tín-đồ Đấng Christ"},
+      {"verse": "12", "type": "paragraph"}
+    ],
+    "5": [
+      {"verse": "1", "type": "heading", "text": "Bổn-phận các trưởng-lão và người trẻ tuổi: sự khiêm-nhượng, tỉnh-thức và bền-đỗ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "offset": 48, "anchor": "Nguyền xin sự", "indent": 1}
+    ]
+  }
+}

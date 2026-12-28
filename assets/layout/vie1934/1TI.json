@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "1TI",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Lời đạt và chào-thăm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "heading", "text": "Các giáo-sư giả"},
+      {"verse": "3", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "heading", "text": "Xem Phao-lô thì biết Chúa hay thương-xót"},
+      {"verse": "12", "type": "paragraph"},
+      {"verse": "18", "type": "heading", "text": "Khuyên phải đánh trận tốt-lành"},
+      {"verse": "18", "type": "paragraph"}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Cầu-nguyện cho mọi người"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "heading", "text": "Thân-phận người đờn-bà"},
+      {"verse": "9", "type": "paragraph"}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Các giám-mục, các chấp-sự phải có phẩm-cách thể nào"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "heading", "text": "Lẽ mầu-nhiệm của sự tin-kính"},
+      {"verse": "14", "type": "paragraph"},
+      {"verse": "16", "type": "poetry", "offset": 59, "anchor": "Đấng đã được", "indent": 1},
+      {"verse": "16", "type": "poetry", "offset": 94, "anchor": "Thì đã được", "indent": 1},
+      {"verse": "16", "type": "poetry", "offset": 140, "anchor": "Được thiên sứ", "indent": 1},
+      {"verse": "16", "type": "poetry", "offset": 166, "anchor": "Được giảng ra", "indent": 1},
+      {"verse": "16", "type": "poetry", "offset": 195, "anchor": "Được thiên hạ", "indent": 1},
+      {"verse": "16", "type": "poetry", "offset": 218, "anchor": "Được cất lên", "indent": 1}
+    ],
+    "4": [
+      {"verse": "1", "type": "heading", "text": "Các giáo-sư giả hầu đến"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "heading", "text": "Chức-vụ của Ti-mô-thê"},
+      {"verse": "6", "type": "paragraph"},
+      {"verse": "11", "type": "paragraph", "indent": 1}
+    ],
+    "5": [
+      {"verse": "1", "type": "heading", "text": "Sự quở-trách"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "heading", "text": "Đờn-bà góa"},
+      {"verse": "3", "type": "paragraph"},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "heading", "text": "Quyền-lợi các trưởng-lão"},
+      {"verse": "17", "type": "paragraph"},
+      {"verse": "21", "type": "heading", "text": "Các qui-tắc khác"},
+      {"verse": "21", "type": "paragraph"},
+      {"verse": "23", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1}
+    ],
+    "6": [
+      {"verse": "1", "type": "heading", "text": "Kẻ đầy-tớ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "heading", "text": "Đoán-phạt các giáo-sư giả"},
+      {"verse": "3", "type": "paragraph"},
+      {"verse": "6", "type": "heading", "text": "Lòng tham của-cải"},
+      {"verse": "6", "type": "paragraph"},
+      {"verse": "11", "type": "heading", "text": "Khuyên Ti-mô-thê"},
+      {"verse": "11", "type": "paragraph"},
+      {"verse": "17", "type": "heading", "text": "Răn-bảo người giàu"},
+      {"verse": "17", "type": "paragraph"},
+      {"verse": "20", "type": "heading", "text": "Lời dặn cuối-cùng cho Ti-mô-thê"},
+      {"verse": "20", "type": "paragraph"},
+      {"verse": "21", "type": "paragraph", "offset": 57, "anchor": "Nguyền xin ân", "indent": 1}
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "JHN",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Ngôi Lời"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "heading", "text": "Lời chứng của Giăng"},
+      {"verse": "19", "type": "paragraph"},
+      {"verse": "29", "type": "paragraph", "indent": 1},
+      {"verse": "35", "type": "heading", "text": "Những môn đồ đầu tiên"},
+      {"verse": "35", "type": "paragraph"},
+      {"verse": "40", "type": "paragraph", "indent": 1},
+      {"verse": "43", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

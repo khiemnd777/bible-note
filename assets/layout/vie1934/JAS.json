@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "JAS",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Lời đạt và chào-thăm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "heading", "text": "Tín-đồ chịu thử-thách phải thể nào"},
+      {"verse": "2", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "heading", "text": "Sự cám-dỗ và ân-điển"},
+      {"verse": "12", "type": "paragraph"},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "heading", "text": "Làm theo lời Đức Chúa Trời"},
+      {"verse": "19", "type": "paragraph"},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "26", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Đừng tây-vị ai"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "heading", "text": "Đức-tin không có việc lành thì chết"},
+      {"verse": "14", "type": "paragraph"},
+      {"verse": "18", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Tội-lỗi của lưỡi"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "13", "type": "heading", "text": "Dấu chỉ sự khôn-ngoan từ trên ban cho"},
+      {"verse": "13", "type": "paragraph"}
+    ],
+    "4": [
+      {"verse": "1", "type": "heading", "text": "Phải chống-trả lòng tư-dục ở trung-tín với Chúa"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "heading", "text": "Về sự nói hành và xét-đoán"},
+      {"verse": "11", "type": "paragraph"},
+      {"verse": "13", "type": "heading", "text": "Việc ngày mai không ai biết chắc"},
+      {"verse": "13", "type": "paragraph"}
+    ],
+    "5": [
+      {"verse": "1", "type": "heading", "text": "Kẻ giàu mà ác"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "heading", "text": "Sự nhịn-nhục trong cơn hoạn-nạn"},
+      {"verse": "7", "type": "paragraph"},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "heading", "text": "Về sự thề"},
+      {"verse": "12", "type": "paragraph"},
+      {"verse": "13", "type": "heading", "text": "Sự cầu-nguyện, xưng tội, và kẻ có tội trở lại đạo"},
+      {"verse": "13", "type": "paragraph"},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

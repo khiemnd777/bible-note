@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "TIT",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Lời đạt và chào-thăm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "heading", "text": "Cách-thức để chọn các trưởng-lão"},
+      {"verse": "5", "type": "paragraph"},
+      {"verse": "10", "type": "heading", "text": "Nết xấu của người Cơ-rết"},
+      {"verse": "10", "type": "paragraph"},
+      {"verse": "15", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Bổn-phận những người già-cả, người trẻ tuổi, và đầy-tớ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "heading", "text": "Ân-điển của Đức Chúa Trời"},
+      {"verse": "11", "type": "paragraph"},
+      {"verse": "15", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Bổn-phận tín-đồ là người Đức Chúa Trời thương-xót"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "heading", "text": "Tín-đồ nên làm việc lành"},
+      {"verse": "8", "type": "paragraph"},
+      {"verse": "12", "type": "heading", "text": "Các sự dặn-bảo khác"},
+      {"verse": "12", "type": "paragraph"},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "offset": 99, "anchor": "Nguyền xin ân", "indent": 1}
+    ]
+  }
+}

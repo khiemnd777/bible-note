@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "COL",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Lời đạt và chào-thăm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "heading", "text": "Phao-lô cảm-tạ và cầu-nguyện về đức-tin của người Cô-lô-se"},
+      {"verse": "3", "type": "paragraph"},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "heading", "text": "Sự cao-trọng Đấng Christ theo bổn-tánh Đức Chúa Trời"},
+      {"verse": "15", "type": "paragraph"},
+      {"verse": "21", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "heading", "text": "Chức-vụ và sự khổ-sở của Phao-lô"},
+      {"verse": "24", "type": "paragraph"}
+    ],
+    "2": [
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "heading", "text": "Phép cứu-chuộc của Đức Chúa Jêsus-Christ được hiệu-nghiệm trọn-vẹn"},
+      {"verse": "8", "type": "paragraph"},
+      {"verse": "16", "type": "heading", "text": "Đạo-lý và phép-tắc của loài người"},
+      {"verse": "16", "type": "paragraph"},
+      {"verse": "20", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Đời mới trong Đấng Christ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "heading", "text": "Bổn-phận ở trong nhà"},
+      {"verse": "18", "type": "paragraph"},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1}
+    ],
+    "4": [
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "heading", "text": "Lời khuyên về sự cầu-nguyện và khôn-ngoan"},
+      {"verse": "2", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "heading", "text": "Sự sai Ti-chi-cơ đi"},
+      {"verse": "7", "type": "paragraph"},
+      {"verse": "10", "type": "heading", "text": "Lời chào-thăm và dặn-dò các đều khác"},
+      {"verse": "10", "type": "paragraph"},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

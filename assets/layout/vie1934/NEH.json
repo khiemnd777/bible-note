@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "NEH",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Bài cầu-nguyện của Nê-hê-mi cho dân Y-sơ-ra-ên"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "1", "type": "paragraph", "offset": 38, "anchor": "Năm thứ hai", "indent": 1},
+      {"verse": "4", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Ạt-ta-xét-xe cho phép Nê-hê-mi đi xây-cất Giê-ru-sa-lem lại"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Sửa các vách-thành Giê-ru-sa-lem lại"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "28", "type": "paragraph", "indent": 1}
+    ],
+    "4": [
+      {"verse": "1", "type": "heading", "text": "Thù-nghịch chống-trả, lập đảng nghịch dân Giu-đa"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1}
+    ],
+    "5": [
+      {"verse": "1", "type": "heading", "text": "Nê-hê-mi binh-vực kẻ nghèo"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1}
+    ],
+    "6": [
+      {"verse": "1", "type": "heading", "text": "Phe-đảng mới nghịch với Nê-hê-mi. — Đức-tin và lòng bền-đỗ của người"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1}
+    ],
+    "7": [
+      {"verse": "1", "type": "heading", "text": "Cai số dân Y-sơ-ra-ên trở về Giu-đa với Xô-rô-ba-bên"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "offset": 148, "anchor": "Nầy là số", "indent": 1},
+      {"verse": "39", "type": "paragraph", "indent": 1},
+      {"verse": "43", "type": "paragraph", "indent": 1},
+      {"verse": "44", "type": "paragraph", "indent": 1},
+      {"verse": "45", "type": "paragraph", "indent": 1},
+      {"verse": "46", "type": "paragraph", "indent": 1},
+      {"verse": "57", "type": "paragraph", "indent": 1},
+      {"verse": "60", "type": "paragraph", "indent": 1},
+      {"verse": "61", "type": "paragraph", "indent": 1},
+      {"verse": "66", "type": "paragraph", "indent": 1},
+      {"verse": "70", "type": "paragraph", "indent": 1},
+      {"verse": "73", "type": "paragraph", "indent": 1},
+      {"verse": "73", "type": "paragraph", "offset": 157, "anchor": "Khi tháng bảy", "indent": 1}
+    ],
+    "8": [
+      {"verse": "1", "type": "heading", "text": "Đọc luật-pháp trước mặt công-chúng.— Giữ lễ lều-tạm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1}
+    ],
+    "9": [
+      {"verse": "1", "type": "heading", "text": "Dân-sự ăn chay và xưng tội.— Người Lê-vi cầu-nguyện"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "26", "type": "paragraph", "indent": 1},
+      {"verse": "28", "type": "paragraph", "indent": 1},
+      {"verse": "32", "type": "paragraph", "indent": 1}
+    ],
+    "10": [
+      {"verse": "1", "type": "heading", "text": "Sự kết ước lại với Đức Chúa Trời"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "28", "type": "paragraph", "indent": 1},
+      {"verse": "32", "type": "paragraph", "indent": 1},
+      {"verse": "35", "type": "paragraph", "indent": 1}
+    ],
+    "11": [
+      {"verse": "1", "type": "heading", "text": "Cai sổ người Giu-đa ở tại Giê-ru-sa-lem và trong khắp xứ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "paragraph", "indent": 1},
+      {"verse": "31", "type": "paragraph", "indent": 1},
+      {"verse": "36", "type": "paragraph", "indent": 1}
+    ],
+    "12": [
+      {"verse": "1", "type": "heading", "text": "Cai số thầy tế-lễ và người Lê-vi"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "paragraph", "indent": 1},
+      {"verse": "27", "type": "heading", "text": "Khánh-thành các vách-thành Giê-ru-sa-lem"},
+      {"verse": "27", "type": "paragraph"},
+      {"verse": "31", "type": "paragraph", "indent": 1},
+      {"verse": "44", "type": "paragraph", "indent": 1}
+    ],
+    "13": [
+      {"verse": "1", "type": "heading", "text": "Lòng sốt-sắng của Nê-hê-mi và luật-pháp. — Diệt các thứ tệ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1},
+      {"verse": "30", "type": "paragraph", "indent": 1},
+      {"verse": "31", "type": "paragraph", "offset": 69, "anchor": "Đức Chúa Trời", "indent": 1}
+    ]
+  }
+}

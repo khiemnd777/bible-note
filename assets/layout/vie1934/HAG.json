@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "HAG",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Bài giảng thứ nhứt.—Khuyên xây lại đền-thờ ở Giê-ru-sa-lem"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Bài giảng thứ hai.—Vinh-quang của đền-thờ mới"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "heading", "text": "Bài giảng thứ ba.—Phước-lành theo đền-thờ mới"},
+      {"verse": "10", "type": "paragraph"},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "heading", "text": "Bài giảng thứ tư.—Lời hứa về phước-lành"},
+      {"verse": "20", "type": "paragraph"}
+    ]
+  }
+}

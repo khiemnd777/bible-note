@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "JOS",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Đức Chúa Trời lại hứa cùng Giô-suê"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "10", "type": "heading", "text": "Giô-suê truyền lịnh ra đi"},
+      {"verse": "10", "type": "paragraph"},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Các thám-tử nhờ Ra-háp tiếp-rước và giải-cứu tại Giê-ri-cô"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Dân Y-sơ-ra-ên qua sông Giô-đanh"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1}
+    ],
+    "4": [
+      {"verse": "1", "type": "heading", "text": "Mười hai hòn đá"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "heading", "text": "Dân-sự đóng trại tại Ghinh-ganh"},
+      {"verse": "19", "type": "paragraph"}
+    ],
+    "5": [
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "heading", "text": "Làm phép cắt-bì cho dân-sự"},
+      {"verse": "2", "type": "paragraph"},
+      {"verse": "9", "type": "heading", "text": "Giữ lễ Vượt-qua"},
+      {"verse": "9", "type": "paragraph"},
+      {"verse": "13", "type": "heading", "text": "Giô-suê xem sự hiện-thấy"},
+      {"verse": "13", "type": "paragraph"}
+    ],
+    "6": [
+      {"verse": "1", "type": "heading", "text": "Chiếm lấy thành Giê-ri-cô"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "26", "type": "paragraph", "indent": 1},
+      {"verse": "27", "type": "paragraph", "indent": 1}
+    ],
+    "7": [
+      {"verse": "1", "type": "heading", "text": "Dân Y-sơ-ra-ên thất trận trước thành A-hi"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "paragraph", "indent": 1},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "heading", "text": "Tội của A-can và sự hình-phạt người"},
+      {"verse": "10", "type": "paragraph"},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1}
+    ],
+    "8": [
+      {"verse": "1", "type": "heading", "text": "Chiếm lấy thành A-hi"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1},
+      {"verse": "30", "type": "heading", "text": "Bàn-thờ lập tại trên núi Ê-banh. — Chứng quả-quyết sự giao-ước"},
+      {"verse": "30", "type": "paragraph"},
+      {"verse": "33", "type": "paragraph", "indent": 1}
+    ],
+    "9": [
+      {"verse": "1", "type": "heading", "text": "Các vua Ca-na-an hiệp đảng nghịch Giô-suê. — Người Ga-ba-ôn nhờ mưu kết ước cùng Y-sơ-ra-ên"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1}
+    ],
+    "10": [
+      {"verse": "1", "type": "heading", "text": "Giô-suê thắng trận gần Ga-ba-ôn. — Chiếm lấy các thành miền nam"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "poetry", "offset": 130, "anchor": "Hỡi mặt trời,", "indent": 1},
+      {"verse": "12", "type": "poetry", "offset": 172, "anchor": "Hỡi mặt trăng,", "indent": 1},
+      {"verse": "13", "type": "poetry"},
+      {"verse": "13", "type": "poetry", "offset": 41, "anchor": "Cho đến chừng", "indent": 1},
+      {"verse": "13", "type": "paragraph", "offset": 91, "anchor": "Điều đó há", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "28", "type": "paragraph", "indent": 1},
+      {"verse": "33", "type": "paragraph", "indent": 1},
+      {"verse": "40", "type": "paragraph", "indent": 1}
+    ],
+    "11": [
+      {"verse": "1", "type": "heading", "text": "Giô-suê thắng trận nơi miền bắc gần nước Mê-rôm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "heading", "text": "Chiếm lấy thành Hát-so và các thành khác"},
+      {"verse": "10", "type": "paragraph"},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1}
+    ],
+    "12": [
+      {"verse": "1", "type": "heading", "text": "Sổ tên các vua bị thất trận"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "paragraph", "indent": 1},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1}
+    ],
+    "13": [
+      {"verse": "1", "type": "heading", "text": "Phân chia xứ ở về phía đông sông Giô-đanh"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1},
+      {"verse": "29", "type": "paragraph", "indent": 1}
+    ],
+    "14": [
+      {"verse": "1", "type": "heading", "text": "Chia xứ ở phía tây sông Giô-đanh"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "heading", "text": "Ban địa-phận Hếp-rôn cho Ca-lép"},
+      {"verse": "6", "type": "paragraph"},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "offset": 102, "anchor": "Từ đây về", "indent": 1}
+    ],
+    "15": [
+      {"verse": "1", "type": "heading", "text": "Địa-phận về chi-phái Giu-đa"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "paragraph", "indent": 1},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "5", "type": "paragraph", "offset": 65, "anchor": "Giới hạn phía", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1},
+      {"verse": "33", "type": "paragraph", "indent": 1},
+      {"verse": "48", "type": "paragraph", "indent": 1},
+      {"verse": "63", "type": "paragraph", "indent": 1}
+    ],
+    "16": [
+      {"verse": "1", "type": "heading", "text": "Địa-phận về con-cháu Giô-sép. — Phần của Ép-ra-im"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1}
+    ],
+    "17": [
+      {"verse": "1", "type": "heading", "text": "Phần của Ma-na-se. Giô-suê chia cho con-cháu Giô-sép địa-phận sẽ đánh lấy"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1}
+    ],
+    "18": [
+      {"verse": "1", "type": "heading", "text": "Phần đất của chi-phái Bên-gia-min"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "offset": 36, "anchor": "Đó là sản", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1}
+    ],
+    "19": [
+      {"verse": "1", "type": "heading", "text": "Những phần đất của sáu chi-phái chót"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1},
+      {"verse": "32", "type": "paragraph", "indent": 1},
+      {"verse": "40", "type": "paragraph", "indent": 1},
+      {"verse": "49", "type": "paragraph", "indent": 1},
+      {"verse": "51", "type": "paragraph", "indent": 1}
+    ],
+    "20": [
+      {"verse": "1", "type": "heading", "text": "Sáu cái thành ẩn-náu"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1}
+    ],
+    "21": [
+      {"verse": "1", "type": "heading", "text": "Bốn mươi tám cái thành cấp cho người Lê-vi"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "27", "type": "paragraph", "indent": 1},
+      {"verse": "34", "type": "paragraph", "indent": 1},
+      {"verse": "41", "type": "paragraph", "indent": 1},
+      {"verse": "43", "type": "paragraph", "indent": 1}
+    ],
+    "22": [
+      {"verse": "1", "type": "heading", "text": "Hai chi-phái và phân nửa chi-phái trở về"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "heading", "text": "Sự cãi nhau về việc lập bàn-thờ nơi mé sông Giô-đanh"},
+      {"verse": "10", "type": "paragraph"},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1},
+      {"verse": "30", "type": "paragraph", "indent": 1},
+      {"verse": "32", "type": "paragraph", "indent": 1}
+    ],
+    "23": [
+      {"verse": "1", "type": "heading", "text": "Bài giảng của Giô-suê cho các quan-trưởng Y-sơ-ra-ên"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1}
+    ],
+    "24": [
+      {"verse": "1", "type": "heading", "text": "Dân-sự hội lại tại Si-chem.— Sự Giô-suê từ-giã. — Lập giao-ước lại"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "paragraph", "indent": 1},
+      {"verse": "29", "type": "paragraph", "indent": 1},
+      {"verse": "32", "type": "paragraph", "indent": 1},
+      {"verse": "33", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

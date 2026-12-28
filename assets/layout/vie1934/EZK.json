@@ -1,0 +1,445 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "EZK",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Ê-xê-chi-ên được Chúa gọi. — Sự hiện-thấy về cái xe"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "paragraph", "indent": 1},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "26", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Ê-xê-chi-ên được Chúa sai. — Sự hiện-thấy về cuốn sách"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Lời Chúa khuyên Ê-xê-chi-ên khi sai đi"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1}
+    ],
+    "4": [
+      {"verse": "1", "type": "heading", "text": "Nói tiên-tri về sự phá-hủy thành Giê-ru-sa-lem"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1}
+    ],
+    "5": [
+      {"verse": "1", "type": "heading", "text": "Sự đoán phạt thành Giê-ru-sa-lem.— Đói-kém, gươm-dao, và sự tản-lạc"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1}
+    ],
+    "6": [
+      {"verse": "1", "type": "heading", "text": "Lời tiên-tri nghịch cùng nước Y-sơ-ra-ên"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1}
+    ],
+    "7": [
+      {"verse": "1", "type": "heading", "text": "Cuối-cùng lời tiên-tri nghịch cùng xứ của Y-sơ-ra-ên"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1}
+    ],
+    "8": [
+      {"verse": "1", "type": "heading", "text": "Sự hiện-thấy về dân Giê-ru-sa-lem thờ thần-tượng"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1}
+    ],
+    "9": [
+      {"verse": "1", "type": "heading", "text": "Sự sửa-phạt thành Giê-ru-sa-lem"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1}
+    ],
+    "10": [
+      {"verse": "1", "type": "heading", "text": "Những than lửa đỏ.— Sự hiện-thấy mới về cái xe"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1}
+    ],
+    "11": [
+      {"verse": "1", "type": "heading", "text": "Sự xét-đoán các quan-trưởng của dân.— Lời hứa cho dân sót Y-sơ-ra-ên.— Rốt sự hiện-thấy"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1}
+    ],
+    "12": [
+      {"verse": "1", "type": "heading", "text": "Sự Sê-đê-kia bị bắt làm phu-tù. — Sự sửa-phạt dân"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1},
+      {"verse": "26", "type": "paragraph", "indent": 1}
+    ],
+    "13": [
+      {"verse": "1", "type": "heading", "text": "Các tiên-tri giả"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1}
+    ],
+    "14": [
+      {"verse": "1", "type": "heading", "text": "Sự sửa-phạt kẻ thờ thần-tượng"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1}
+    ],
+    "15": [
+      {"verse": "1", "type": "heading", "text": "Dân Y-sơ-ra-ên sánh với cây nho đưng"},
+      {"verse": "1", "type": "paragraph"}
+    ],
+    "16": [
+      {"verse": "1", "type": "heading", "text": "Sự bạc-ngãi và bất-trung của Giê-ru-sa-lem. — Giao-ước mới giữa Đức Chúa Trời và dân Y-sơ-ra-ên"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1},
+      {"verse": "28", "type": "paragraph", "indent": 1},
+      {"verse": "35", "type": "paragraph", "indent": 1},
+      {"verse": "44", "type": "paragraph", "indent": 1},
+      {"verse": "49", "type": "paragraph", "indent": 1},
+      {"verse": "53", "type": "paragraph", "indent": 1},
+      {"verse": "60", "type": "paragraph", "indent": 1}
+    ],
+    "17": [
+      {"verse": "1", "type": "heading", "text": "Sự phạt vua Sê-đê-kia, vì trái giao-ước đã lập với vua nước Ba-by-lôn"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1}
+    ],
+    "18": [
+      {"verse": "1", "type": "heading", "text": "Mỗi người gặt giống mình đã gieo"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "paragraph", "indent": 1},
+      {"verse": "29", "type": "paragraph", "indent": 1},
+      {"verse": "30", "type": "paragraph", "indent": 1}
+    ],
+    "19": [
+      {"verse": "1", "type": "heading", "text": "Bài ca thương của Ê-xê-chi-ên về các quan-trưởng Y-sơ-ra-ên"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "paragraph", "offset": 9, "anchor": "Mẹ ngươi xưa", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1}
+    ],
+    "20": [
+      {"verse": "1", "type": "heading", "text": "Lời quở-trách Y-sơ-ra-ên và lời hứa về ngày sau"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "27", "type": "paragraph", "indent": 1},
+      {"verse": "30", "type": "paragraph", "indent": 1},
+      {"verse": "39", "type": "paragraph", "indent": 1},
+      {"verse": "45", "type": "heading", "text": "Sự xét-đoán dân Y-sơ-ra-ên và dân Am-môn"},
+      {"verse": "45", "type": "paragraph"},
+      {"verse": "49", "type": "paragraph", "indent": 1}
+    ],
+    "21": [
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1},
+      {"verse": "28", "type": "paragraph", "indent": 1}
+    ],
+    "22": [
+      {"verse": "1", "type": "heading", "text": "Tội trọng của Giê-ru-sa-lem"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1}
+    ],
+    "23": [
+      {"verse": "1", "type": "heading", "text": "Sự phán-xét Sa-ma-ri và Giê-ru-sa-lem"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "32", "type": "paragraph", "indent": 1},
+      {"verse": "36", "type": "paragraph", "indent": 1},
+      {"verse": "43", "type": "paragraph", "indent": 1},
+      {"verse": "46", "type": "paragraph", "indent": 1}
+    ],
+    "24": [
+      {"verse": "1", "type": "heading", "text": "Sự hủy-phá thành Giê-ru-sa-lem"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "paragraph", "indent": 1}
+    ],
+    "25": [
+      {"verse": "1", "type": "heading", "text": "Lời tiên-tri về dân Am-môn, Mô-áp, Ê-đôm, và Phi-li-tin"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "offset": 67, "anchor": "Chúa Giê-hô-va phán", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1}
+    ],
+    "26": [
+      {"verse": "1", "type": "heading", "text": "Lời tiên-tri về thành Ty-rơ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1}
+    ],
+    "27": [
+      {"verse": "1", "type": "heading", "text": "Lời than-vãn về sự thành Ty-rơ đổ-nát"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "26", "type": "paragraph", "indent": 1},
+      {"verse": "28", "type": "paragraph", "indent": 1}
+    ],
+    "28": [
+      {"verse": "1", "type": "heading", "text": "Lời tiên-tri và ca thương về vua Ty-rơ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "heading", "text": "Lời tiên-tri về sự Si-đôn bị đổ-nát"},
+      {"verse": "20", "type": "paragraph"},
+      {"verse": "25", "type": "paragraph", "indent": 1}
+    ],
+    "29": [
+      {"verse": "1", "type": "heading", "text": "Lời tiên-tri nghịch cùng Pha-ra-ôn và Ê-díp-tô"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1}
+    ],
+    "30": [
+      {"verse": "1", "type": "heading", "text": "Lời tiên-tri mới nghịch cùng Ê-díp-tô"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1}
+    ],
+    "31": [
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1}
+    ],
+    "32": [
+      {"verse": "1", "type": "heading", "text": "Lời ca thương về sự diệt-vong của nước Ê-díp-tô và vua nước ấy"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1},
+      {"verse": "26", "type": "paragraph", "indent": 1},
+      {"verse": "29", "type": "paragraph", "indent": 1},
+      {"verse": "31", "type": "paragraph", "indent": 1}
+    ],
+    "33": [
+      {"verse": "1", "type": "heading", "text": "Chức-vụ của người tiên-tri"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "heading", "text": "Tin Giê-ru-sa-lem bị bắt"},
+      {"verse": "21", "type": "paragraph"},
+      {"verse": "23", "type": "paragraph", "indent": 1},
+      {"verse": "27", "type": "paragraph", "indent": 1},
+      {"verse": "30", "type": "paragraph", "indent": 1}
+    ],
+    "34": [
+      {"verse": "1", "type": "heading", "text": "Lời tiên-tri nghịch cùng những kẻ dắt-dẫn của Y-sơ-ra-ên. — Lời hứa và yên-ủi"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "paragraph", "indent": 1}
+    ],
+    "35": [
+      {"verse": "1", "type": "heading", "text": "Lời tiên-tri nghịch cùng Ê-đôm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1}
+    ],
+    "36": [
+      {"verse": "1", "type": "heading", "text": "Sự lập lại dân Y-sơ-ra-ên"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "29", "type": "paragraph", "indent": 1},
+      {"verse": "33", "type": "paragraph", "indent": 1},
+      {"verse": "37", "type": "paragraph", "indent": 1}
+    ],
+    "37": [
+      {"verse": "1", "type": "heading", "text": "Sự hiện-thấy về hài-cốt được sống lại"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1}
+    ],
+    "38": [
+      {"verse": "1", "type": "heading", "text": "Lời tiên-tri nghịch cùng Gót và các dân ngoại khác"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1}
+    ],
+    "39": [
+      {"verse": "1", "type": "heading", "text": "Lời tiên-tri khác nghịch cùng Gót. Hứa cùng Y-sơ-ra-ên về sau được vinh-hiển"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "paragraph", "indent": 1}
+    ],
+    "40": [
+      {"verse": "1", "type": "heading", "text": "Sự hiện-thấy về đền-thờ lập lại"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1},
+      {"verse": "28", "type": "paragraph", "indent": 1},
+      {"verse": "32", "type": "paragraph", "indent": 1},
+      {"verse": "35", "type": "paragraph", "indent": 1},
+      {"verse": "44", "type": "paragraph", "indent": 1},
+      {"verse": "47", "type": "paragraph", "indent": 1},
+      {"verse": "48", "type": "paragraph", "indent": 1}
+    ],
+    "41": [
+      {"verse": "1", "type": "heading", "text": "Tả cảnh trong đền-thờ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "offset": 139, "anchor": "Đền thờ, về", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1}
+    ],
+    "42": [
+      {"verse": "1", "type": "heading", "text": "Các phòng của hành-lang trong"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1}
+    ],
+    "43": [
+      {"verse": "1", "type": "heading", "text": "Sự hiện-thấy về vinh-quang Đức Giê-hô-va"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1}
+    ],
+    "44": [
+      {"verse": "1", "type": "heading", "text": "Người trong nơi thánh"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1},
+      {"verse": "28", "type": "paragraph", "indent": 1}
+    ],
+    "45": [
+      {"verse": "1", "type": "heading", "text": "Sự chia xứ.— Lệ định các của-lễ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1}
+    ],
+    "46": [
+      {"verse": "1", "type": "heading", "text": "Hiên-cửa của vua. — Luật về các của-lễ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1}
+    ],
+    "47": [
+      {"verse": "1", "type": "heading", "text": "Con sông ra từ đền-thờ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "heading", "text": "Bờ-cõi của đất"},
+      {"verse": "13", "type": "paragraph"},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1}
+    ],
+    "48": [
+      {"verse": "1", "type": "heading", "text": "Sự chia đất mới. Đặt tên thành là « Đức Giê-hô-va ở đó »"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1},
+      {"verse": "29", "type": "paragraph", "indent": 1},
+      {"verse": "30", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

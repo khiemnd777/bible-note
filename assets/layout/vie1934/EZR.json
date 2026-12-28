@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "EZR",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Vua Si-ru ra sắc-chỉ cho phép cất đền lại, và cho dân Giu-đa trở về Giê-ru-sa-lem"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Dựng sổ dân Giu-đa trở về Giu-đê với Xô-rô-ba-bên"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "36", "type": "paragraph", "indent": 1},
+      {"verse": "40", "type": "paragraph", "indent": 1},
+      {"verse": "41", "type": "paragraph", "indent": 1},
+      {"verse": "42", "type": "paragraph", "indent": 1},
+      {"verse": "43", "type": "paragraph", "indent": 1},
+      {"verse": "55", "type": "paragraph", "indent": 1},
+      {"verse": "58", "type": "paragraph", "indent": 1},
+      {"verse": "59", "type": "paragraph", "indent": 1},
+      {"verse": "64", "type": "paragraph", "indent": 1},
+      {"verse": "68", "type": "paragraph", "indent": 1},
+      {"verse": "70", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Lập lại bàn-thờ và sự dâng của-lễ. — Xây-cất nền của đền-thờ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1}
+    ],
+    "4": [
+      {"verse": "1", "type": "heading", "text": "Các thù-nghịch dân Giu-đa ngăn-cản việc xây-cất đền-thờ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "11", "type": "paragraph", "offset": 65, "anchor": "Các tôi tớ", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "offset": 157, "anchor": "Nguyện các ngươi", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1}
+    ],
+    "5": [
+      {"verse": "1", "type": "heading", "text": "Khởi lại công-việc xây-cất đền-thờ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "offset": 17, "anchor": "Chúc vua Đa-ri-út", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1}
+    ],
+    "6": [
+      {"verse": "1", "type": "heading", "text": "Vua Đa-ri-út ra chỉ-dụ cho phép cất. — Khánh-thành đền-thờ và giữ lễ Vượt-qua"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1}
+    ],
+    "7": [
+      {"verse": "1", "type": "heading", "text": "E-xơ-ra trở về Giê-ru-sa-lem. — Ạt-ta-xét-xe ra chiếu-chỉ cho phép lập lại việc thờ-phượng"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "paragraph", "indent": 1},
+      {"verse": "27", "type": "paragraph", "indent": 1}
+    ],
+    "8": [
+      {"verse": "1", "type": "heading", "text": "Sổ dân Y-sơ-ra-ên trở về Giê-ru-sa-lem. — Thuật hành-trình của chúng"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1},
+      {"verse": "31", "type": "paragraph", "indent": 1},
+      {"verse": "35", "type": "paragraph", "indent": 1}
+    ],
+    "9": [
+      {"verse": "1", "type": "heading", "text": "E-xơ-ra buồn-rầu vì cớ dân Y-sơ-ra-ên cưới người ngoại. — Bài cầu-nguyện người"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "5", "type": "paragraph", "indent": 1}
+    ],
+    "10": [
+      {"verse": "1", "type": "heading", "text": "Đuổi các người nữ ngoại-bang"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "18", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

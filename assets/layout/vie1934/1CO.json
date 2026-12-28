@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "1CO",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Lời đạt và chào-thăm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "heading", "text": "Lời tạ ơn"},
+      {"verse": "4", "type": "paragraph"},
+      {"verse": "10", "type": "heading", "text": "Khuyên phải hiệp làm một"},
+      {"verse": "10", "type": "paragraph"},
+      {"verse": "17", "type": "heading", "text": "Sự dồ-dại về thập-tự-giá làm cho sự khôn-ngoan thế-gian bị thua"},
+      {"verse": "17", "type": "paragraph"},
+      {"verse": "19", "type": "poetry", "offset": 23, "anchor": "Ta sẽ hủy", "indent": 1},
+      {"verse": "19", "type": "poetry", "offset": 73, "anchor": "Tiêu trừ sự", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "26", "type": "paragraph", "indent": 1}
+    ],
+    "2": [
+      {"verse": "1", "type": "heading", "text": "Sự giảng của Phao-lô là thể nào và có mục-đích gì"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "heading", "text": "Sự khôn-ngoan Chúa trong Tin-lành là sự mầu-nhiệm chỉ nhờ Đức Thánh-Linh tỏ ra"},
+      {"verse": "6", "type": "paragraph"},
+      {"verse": "9", "type": "poetry", "offset": 27, "anchor": "Aáy là sự", "indent": 1},
+      {"verse": "9", "type": "poetry", "offset": 67, "anchor": "Và lòng người", "indent": 1},
+      {"verse": "9", "type": "poetry", "offset": 96, "anchor": "Nhưng Đức Chúa", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Ý bè-đảng gây nên sự cãi-lẫy"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "9", "type": "heading", "text": "Chỉ Đấng Christ là nền Hội-thánh"},
+      {"verse": "9", "type": "paragraph"},
+      {"verse": "16", "type": "heading", "text": "Tín-đồ là đền-thờ của Đức Chúa Trời"},
+      {"verse": "16", "type": "paragraph"},
+      {"verse": "21", "type": "paragraph", "indent": 1}
+    ],
+    "4": [
+      {"verse": "1", "type": "heading", "text": "Chỉ Chúa là Đấng đoán-xét"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "heading", "text": "Sự kiêu-ngạo của người Cô-rinh-tô; sự khiêm-nhường của các sứ-đồ"},
+      {"verse": "6", "type": "paragraph"},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "heading", "text": "Phao-lô đã dẫn người Cô-rinh-tô theo đạo Tin-lành, báo tin đến thăm"},
+      {"verse": "14", "type": "paragraph"},
+      {"verse": "18", "type": "paragraph", "indent": 1}
+    ],
+    "5": [
+      {"verse": "1", "type": "heading", "text": "Gương rất xấu tại Cô-rinh-tô"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1}
+    ],
+    "6": [
+      {"verse": "1", "type": "heading", "text": "Việc kiện trước mặt kẻ ngoại-đạo"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "9", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "heading", "text": "Khuyên tránh sự ô-uế"},
+      {"verse": "12", "type": "paragraph"},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1}
+    ],
+    "7": [
+      {"verse": "1", "type": "heading", "text": "Về sự cưới gả"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "10", "type": "heading", "text": "Về đạo vợ chồng.— Tín-đồ của Đấng Christ trong các đấng-bậc xã-hội"},
+      {"verse": "10", "type": "paragraph"},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "heading", "text": "Về sự bất-hôn"},
+      {"verse": "25", "type": "paragraph"},
+      {"verse": "29", "type": "paragraph", "indent": 1},
+      {"verse": "35", "type": "paragraph", "indent": 1},
+      {"verse": "39", "type": "paragraph", "indent": 1}
+    ],
+    "8": [
+      {"verse": "1", "type": "heading", "text": "Của cúng thần-tượng"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1}
+    ],
+    "9": [
+      {"verse": "1", "type": "heading", "text": "Quyền-lợi của chức sứ-đồ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "heading", "text": "Các đều Phao-lô liều-bỏ"},
+      {"verse": "15", "type": "paragraph"},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "24", "type": "paragraph", "indent": 1}
+    ],
+    "10": [
+      {"verse": "1", "type": "heading", "text": "Lấy sự sửa-phạt dân Y-sơ-ra-ên làm gương"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "11", "type": "paragraph", "indent": 1},
+      {"verse": "14", "type": "heading", "text": "Bàn-thờ Chúa nghịch với bàn-thờ ngoại-đạo"},
+      {"verse": "14", "type": "paragraph"},
+      {"verse": "23", "type": "heading", "text": "Bổn-phận phải giúp kẻ yếu-đuối"},
+      {"verse": "23", "type": "paragraph"}
+    ],
+    "11": [
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "heading", "text": "Cách đờn-bà ăn-mặc trong đám hội"},
+      {"verse": "2", "type": "paragraph"},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "16", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "heading", "text": "Bữa ăn thân-ái và Tiệc-thánh"},
+      {"verse": "17", "type": "paragraph"},
+      {"verse": "23", "type": "paragraph", "indent": 1},
+      {"verse": "30", "type": "paragraph", "indent": 1},
+      {"verse": "34", "type": "paragraph", "offset": 99, "anchor": "Còn các việc", "indent": 1}
+    ],
+    "12": [
+      {"verse": "1", "type": "heading", "text": "Các sự ban-cho khác nhau và Thánh-Linh chỉ một"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "12", "type": "heading", "text": "Thân và chi-thể Đấng Christ"},
+      {"verse": "12", "type": "paragraph"},
+      {"verse": "21", "type": "paragraph", "indent": 1},
+      {"verse": "27", "type": "paragraph", "indent": 1},
+      {"verse": "31", "type": "paragraph", "indent": 1}
+    ],
+    "13": [
+      {"verse": "1", "type": "heading", "text": "Sự yêu-thương"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1}
+    ],
+    "14": [
+      {"verse": "1", "type": "heading", "text": "Về sự ban-cho nói tiếng lạ và nói tiên-tri"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "6", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "20", "type": "paragraph", "indent": 1},
+      {"verse": "26", "type": "heading", "text": "Thứ-tự trong khi nhóm lại"},
+      {"verse": "26", "type": "paragraph"},
+      {"verse": "33", "type": "paragraph", "offset": 75, "anchor": "Hãy làm như", "indent": 1},
+      {"verse": "37", "type": "paragraph", "indent": 1},
+      {"verse": "39", "type": "paragraph", "indent": 1}
+    ],
+    "15": [
+      {"verse": "1", "type": "heading", "text": "Lẽ chắc-chắn về sự sống lại của Đức Chúa Jêsus-Christ"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "12", "type": "heading", "text": "Đều hệ-trọng về sự sống lại của Đức Chúa Jêsus-Christ"},
+      {"verse": "12", "type": "paragraph"},
+      {"verse": "20", "type": "heading", "text": "Đức Chúa Jêsus-Christ là trái đầu mùa của sự sống lại"},
+      {"verse": "20", "type": "paragraph"},
+      {"verse": "29", "type": "paragraph", "indent": 1},
+      {"verse": "35", "type": "heading", "text": "Chất của thân-thể người sống lại"},
+      {"verse": "35", "type": "paragraph"},
+      {"verse": "42", "type": "paragraph", "indent": 1},
+      {"verse": "50", "type": "heading", "text": "Sự biến-hóa và thắng-trận sau-cùng"},
+      {"verse": "50", "type": "paragraph"},
+      {"verse": "58", "type": "paragraph", "indent": 1}
+    ],
+    "16": [
+      {"verse": "1", "type": "heading", "text": "Việc góp tiền"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "heading", "text": "Sự định sẵn của Phao-lô"},
+      {"verse": "5", "type": "paragraph"},
+      {"verse": "10", "type": "heading", "text": "Dặn-dò và chào-thăm"},
+      {"verse": "10", "type": "paragraph"},
+      {"verse": "12", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "15", "type": "paragraph", "indent": 1},
+      {"verse": "19", "type": "paragraph", "indent": 1},
+      {"verse": "21", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "paragraph", "indent": 1},
+      {"verse": "23", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

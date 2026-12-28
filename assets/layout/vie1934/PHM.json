@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "PHM",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Lời đạt và chào-thăm"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "heading", "text": "Đức-tin và lòng thương-yêu của Phi-lê-môn"},
+      {"verse": "4", "type": "paragraph"},
+      {"verse": "8", "type": "heading", "text": "Phao-lô vì Ô-nê-sim cầu-xin"},
+      {"verse": "8", "type": "paragraph"},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "paragraph", "indent": 1},
+      {"verse": "22", "type": "heading", "text": "Phao-lô sẽ trở về"},
+      {"verse": "22", "type": "paragraph"},
+      {"verse": "23", "type": "paragraph", "indent": 1},
+      {"verse": "25", "type": "paragraph", "indent": 1}
+    ]
+  }
+}

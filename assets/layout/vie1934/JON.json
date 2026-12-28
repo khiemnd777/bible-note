@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "edition": "vie1934",
+  "revision": "0f302f389ca3ff68c9cf80b3a4bd0015b6d1e63c8c56e8ba81b2cbc7998927ba",
+  "book": "JON",
+  "chapters": {
+    "1": [
+      {"verse": "1", "type": "heading", "text": "Giô-na được sai đến Ni-ni-ve, trốn qua Ta-rê-si, rồi bị quăng xuống biển"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "3", "type": "paragraph", "indent": 1},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "8", "type": "paragraph", "indent": 1},
+      {"verse": "13", "type": "paragraph", "indent": 1},
+      {"verse": "17", "type": "heading", "text": "Giô-na bị cá nuốt. — Người cầu-xin và được cứu"},
+      {"verse": "17", "type": "paragraph"}
+    ],
+    "2": [
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "2", "type": "poetry", "offset": 16, "anchor": "Tôi gặp hoạn", "indent": 1},
+      {"verse": "2", "type": "poetry", "offset": 57, "anchor": "Thì Ngài đã", "indent": 1},
+      {"verse": "2", "type": "poetry", "offset": 86, "anchor": "Từ trong bụng", "indent": 1},
+      {"verse": "2", "type": "poetry", "offset": 120, "anchor": "Thì Ngài đã", "indent": 1},
+      {"verse": "3", "type": "poetry"},
+      {"verse": "3", "type": "poetry", "offset": 54, "anchor": "Và dòng nước", "indent": 1},
+      {"verse": "3", "type": "poetry", "offset": 88, "anchor": "Hết thảy những", "indent": 1},
+      {"verse": "4", "type": "poetry"},
+      {"verse": "4", "type": "poetry", "offset": 59, "anchor": "Dầu vậy, tôi", "indent": 1},
+      {"verse": "5", "type": "poetry"},
+      {"verse": "5", "type": "poetry", "offset": 51, "anchor": "Vực sâu vây", "indent": 1},
+      {"verse": "5", "type": "poetry", "offset": 78, "anchor": "Rong rêu vấn", "indent": 1},
+      {"verse": "6", "type": "poetry"},
+      {"verse": "6", "type": "poetry", "offset": 42, "anchor": "Đất đã đóng", "indent": 1},
+      {"verse": "6", "type": "poetry", "offset": 80, "anchor": "Hỡi Giê-hô-va Đức", "indent": 1},
+      {"verse": "7", "type": "poetry"},
+      {"verse": "7", "type": "poetry", "offset": 74, "anchor": "Và lời cầu", "indent": 1},
+      {"verse": "8", "type": "poetry"},
+      {"verse": "8", "type": "poetry", "offset": 42, "anchor": "Thì lìa bỏ", "indent": 1},
+      {"verse": "9", "type": "poetry"},
+      {"verse": "9", "type": "poetry", "offset": 69, "anchor": "Tôi sẽ trả", "indent": 1},
+      {"verse": "9", "type": "poetry", "offset": 102, "anchor": "Sự cứu đến", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1}
+    ],
+    "3": [
+      {"verse": "1", "type": "heading", "text": "Giô-na tại Ni-ni-ve. — Sự ăn-năn của người Ni-ni-ve"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "10", "type": "paragraph", "indent": 1}
+    ],
+    "4": [
+      {"verse": "1", "type": "heading", "text": "Sự không bằng lòng của Giô-na. — Lời quở-trách của Đức Giê-hô-va"},
+      {"verse": "1", "type": "paragraph"},
+      {"verse": "4", "type": "paragraph", "indent": 1},
+      {"verse": "5", "type": "paragraph", "indent": 1},
+      {"verse": "7", "type": "paragraph", "indent": 1},
+      {"verse": "9", "type": "paragraph", "indent": 1}
+    ]
+  }
+}
