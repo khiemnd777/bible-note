@@ -295,6 +295,42 @@ abstract class Strings {
   /// **'Sửa ghi chú'**
   String get editNote;
 
+  /// No description provided for @shareNoteImage.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chia sẻ ảnh'**
+  String get shareNoteImage;
+
+  /// No description provided for @noteImagePreview.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xem trước ảnh'**
+  String get noteImagePreview;
+
+  /// No description provided for @noteImageHeading.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ghi chú'**
+  String get noteImageHeading;
+
+  /// No description provided for @noteImageEmptyVerse.
+  ///
+  /// In vi, this message translates to:
+  /// **'Bản dịch này để trống nội dung câu.'**
+  String get noteImageEmptyVerse;
+
+  /// No description provided for @noteImageTooLong.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ghi chú quá dài để chia sẻ trong một ảnh.'**
+  String get noteImageTooLong;
+
+  /// No description provided for @noteImageShareError.
+  ///
+  /// In vi, this message translates to:
+  /// **'Không thể chia sẻ ảnh. Vui lòng thử lại.'**
+  String get noteImageShareError;
+
   /// No description provided for @saveNote.
   ///
   /// In vi, this message translates to:

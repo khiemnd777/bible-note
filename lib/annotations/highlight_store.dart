@@ -470,15 +470,20 @@ class HighlightStore {
 
   Future<void> deleteNote(BibleNote note) async {
     await _db.transaction(() async {
-      final deleted = await _db.customWriteReturning(
-        'DELETE FROM verse_note WHERE id = ? AND updated_at = ? RETURNING verse_id',
-        variables: [
-          Variable(note.id),
-          Variable(note.updatedAt.microsecondsSinceEpoch),
-        ],
-      );
-      if (deleted.isEmpty) throw StateError('Note changed or no longer exists');
-      await _removeUnusedSnapshot(deleted.single.read<int>('verse_id'));
+      final target = await _db
+          .customSelect(
+            'SELECT verse_id FROM verse_note WHERE id = ? AND updated_at = ?',
+            variables: [
+              Variable(note.id),
+              Variable(note.updatedAt.microsecondsSinceEpoch),
+            ],
+          )
+          .getSingleOrNull();
+      if (target == null) throw StateError('Note changed or no longer exists');
+      await _db.customStatement('DELETE FROM verse_note WHERE id = ?', [
+        note.id,
+      ]);
+      await _removeUnusedSnapshot(target.read<int>('verse_id'));
     });
   }
 

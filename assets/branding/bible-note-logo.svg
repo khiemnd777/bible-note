@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="376" height="104" viewBox="0 0 376 104" role="img" aria-labelledby="title">
+  <title id="title">Logo Bible Note</title>
+  <g transform="translate(12 12) scale(1.25)">
+    <rect width="64" height="64" rx="14" fill="#4F6448"/>
+    <path d="M6 16C15 13 24 15 32 19C40 15 49 13 58 16V46C49 43 40 44 32 49C24 44 15 43 6 46Z" fill="#FBF9F2"/>
+    <path d="M14 22H24A3 3 0 0 1 27 25V37A3 3 0 0 1 24 40H14A3 3 0 0 1 11 37V25A3 3 0 0 1 14 22Z" fill="#F0C66E"/>
+    <path d="M40 22H50A3 3 0 0 1 53 25V37A3 3 0 0 1 50 40H40A3 3 0 0 1 37 37V25A3 3 0 0 1 40 22Z" fill="#C4D6AC"/>
+    <path d="M30.9 22H33.1V27H36V29.2H33.1V39H30.9V29.2H28V27H30.9Z" fill="#32412C"/>
+    <g fill="none" stroke="#32412C" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14.5 36L19 26L23.5 36M16.2 32.5H21.8"/>
+      <path d="M48.5 29V36M48.5 33C48.5 30.8 47 29.3 45 29.3C43 29.3 41.5 30.8 41.5 33C41.5 35.2 43 36.5 45 36.5C47 36.5 48.5 35 48.5 33Z"/>
+    </g>
+  </g>
+  <text x="113" y="67" fill="#32412C" font-family="Georgia, serif" font-size="49">Bible Note</text>
+</svg>

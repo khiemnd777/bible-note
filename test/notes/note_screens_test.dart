@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:io';
 
 import 'package:bible_note/annotations/highlight_presentation.dart';
 import 'package:bible_note/annotations/highlight_store.dart';
@@ -6,21 +7,24 @@ import 'package:bible_note/l10n/strings.dart';
 import 'package:bible_note/notes/note_screens.dart';
 import 'package:bible_note/reader/reader_model.dart';
 import 'package:bible_note/scripture/library.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 const _text = 'Ban đầu có Ngôi Lời';
 
-NoteAnchor _anchor(int start, int end) => NoteAnchor(
-  edition: 'vie1934',
-  revision: 'r1',
-  book: 'JHN',
-  chapter: 1,
-  verse: '1',
-  text: _text,
-  start: start,
-  end: end,
-);
+NoteAnchor _anchor(int start, int end, {String edition = 'vie1934'}) =>
+    NoteAnchor(
+      edition: edition,
+      revision: 'r1',
+      book: 'JHN',
+      chapter: 1,
+      verse: '1',
+      text: _text,
+      start: start,
+      end: end,
+    );
 
 BibleNote _note(int id, NoteAnchor anchor, String body) => BibleNote(
   id: id,
@@ -145,4 +149,108 @@ void main() {
       );
     });
   }
+
+  testWidgets('chia sẻ PNG từ ghi chú trên một cụm và giữ toàn bộ câu', (
+    tester,
+  ) async {
+    tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = const Size(390, 650);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    addTearDown(tester.view.resetPhysicalSize);
+
+    final temp = Directory.systemTemp.createTempSync('bible-note-share-test');
+    addTearDown(() => temp.deleteSync(recursive: true));
+    final messenger = tester.binding.defaultBinaryMessenger;
+    const tempChannel = MethodChannel('plugins.flutter.io/path_provider');
+    const shareChannel = MethodChannel('dev.fluttercommunity.plus/share');
+    messenger.setMockMethodCallHandler(
+      tempChannel,
+      (_) => SynchronousFuture(temp.path),
+    );
+    MethodCall? shareCall;
+    messenger.setMockMethodCallHandler(shareChannel, (call) {
+      shareCall = call;
+      return SynchronousFuture('');
+    });
+    addTearDown(() {
+      messenger.setMockMethodCallHandler(tempChannel, null);
+      messenger.setMockMethodCallHandler(shareChannel, null);
+    });
+
+    final body = List.filled(
+      14,
+      'Ghi chú dòng dài để kiểm tra xuất ảnh.',
+    ).join('\n');
+    final note = BibleNote(
+      id: 1,
+      anchor: _anchor(11, _text.length, edition: 'ovcb'),
+      body: jsonEncode({
+        'v': 1,
+        'text': body,
+        'runs': [
+          [0, 7, 7],
+        ],
+      }),
+      updatedAt: DateTime.utc(2026),
+    );
+
+    await tester.pumpWidget(
+      MaterialApp(
+        locale: const Locale('vi'),
+        localizationsDelegates: Strings.localizationsDelegates,
+        supportedLocales: Strings.supportedLocales,
+        home: NoteListScreen(
+          model: _Model([note]),
+          anchor: _anchor(0, _text.length, edition: 'ovcb'),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('note-1')));
+    await tester.pumpAndSettle();
+    expect(find.text(_text), findsNothing);
+    expect(find.text('Ngôi Lời'), findsOneWidget);
+    await tester.tap(find.byTooltip('Chia sẻ ảnh'));
+    await tester.pumpAndSettle();
+
+    expect(shareCall, isNull);
+    expect(find.text('Xem trước ảnh'), findsOneWidget);
+    expect(find.text(_text), findsOneWidget);
+    expect(find.text('JHN 1:1  ·  ovcb'), findsOneWidget);
+    expect(
+      find.textContaining('creativecommons.org/licenses/by-sa/4.0/'),
+      findsOneWidget,
+    );
+    final rich = tester.widget<Text>(find.text(body)).textSpan as TextSpan;
+    final first = rich.children!.first as TextSpan;
+    expect(first.style?.fontWeight, FontWeight.bold);
+    expect(first.style?.fontStyle, FontStyle.italic);
+    expect(first.style?.decoration, TextDecoration.underline);
+
+    await tester.runAsync(
+      () => tester.tap(find.widgetWithText(FilledButton, 'Chia sẻ ảnh')),
+    );
+    for (var i = 0; i < 100 && shareCall == null; i++) {
+      // PNG rasterization and file I/O run outside the widget test clock.
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 20)),
+      );
+      await tester.pump();
+    }
+    expect(shareCall, isNotNull);
+    final shared = shareCall!;
+    expect(shared.method, 'share');
+    expect(shared.arguments['mimeTypes'], ['image/png']);
+    expect(shared.arguments['text'], isNull);
+    expect(shared.arguments['originWidth'], greaterThan(0));
+    final path = (shared.arguments['paths'] as List).single as String;
+    expect(path, endsWith('bible-note.png'));
+    final png = File(path).readAsBytesSync();
+    expect(png.take(8), [137, 80, 78, 71, 13, 10, 26, 10]);
+    final header = ByteData.sublistView(png);
+    expect(header.getUint32(16), 1080);
+    expect(header.getUint32(20), greaterThan(1300));
+    await tester.pumpAndSettle();
+    expect(find.text('Xem trước ảnh'), findsOneWidget);
+  });
 }

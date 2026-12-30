@@ -2,8 +2,10 @@ import 'dart:io';
 
 import 'package:bible_note/annotations/highlight_store.dart';
 import 'package:drift/drift.dart';
+import 'package:drift/isolate.dart';
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:sqlite3/sqlite3.dart';
 
 const _text = 'đời đời';
 const _body = '{"ops":[{"insert":"Bình an","attributes":{"bold":true}}]}';
@@ -152,6 +154,43 @@ void main() {
       expect(await anchors(), isEmpty);
     },
   );
+
+  test('lỗi dọn bản chụp giữ lại ghi chú đã lưu', () async {
+    final directory = await Directory.systemTemp.createTemp('note-delete-');
+    addTearDown(() => directory.delete(recursive: true));
+    final file = File('${directory.path}/annotations.sqlite');
+    await store.close();
+    store = await HighlightStore.open(file: file);
+    await store.saveNote(anchor: _anchor(), body: _body);
+    final saved = (await store.loadNotes()).single;
+
+    final database = sqlite3.open(file.path);
+    addTearDown(database.close);
+    database.execute('''
+      CREATE TRIGGER fail_snapshot_cleanup BEFORE DELETE ON annotated_verse
+      BEGIN
+        SELECT RAISE(ABORT, 'snapshot cleanup failed');
+      END
+    ''');
+
+    await expectLater(
+      store.deleteNote(saved),
+      throwsA(
+        isA<DriftRemoteException>().having(
+          (error) => error.remoteCause.toString(),
+          'remoteCause',
+          contains('snapshot cleanup failed'),
+        ),
+      ),
+    );
+    final restored = (await store.loadNotes()).single;
+    expect((restored.id, restored.body), (saved.id, saved.body));
+
+    database.execute('DROP TRIGGER fail_snapshot_cleanup');
+    await store.deleteNote(saved);
+    expect(await store.loadNotes(), isEmpty);
+    expect(database.select('SELECT id FROM annotated_verse'), isEmpty);
+  });
 
   test(
     'lấy màu theo từng phiên bản câu, kể cả vùng tô chưa có ghi chú',

@@ -7,7 +7,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Ghi Chú Kinh Thánh</string>
+	<string>Bible</string>
 	<key>CFBundleLocalizations</key>
 	<array>
 		<string>vi</string>
