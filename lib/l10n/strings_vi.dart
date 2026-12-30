@@ -112,6 +112,24 @@ class StringsVi extends Strings {
   String get editNote => 'Sửa ghi chú';
 
   @override
+  String get shareNoteImage => 'Chia sẻ ảnh';
+
+  @override
+  String get noteImagePreview => 'Xem trước ảnh';
+
+  @override
+  String get noteImageHeading => 'Ghi chú';
+
+  @override
+  String get noteImageEmptyVerse => 'Bản dịch này để trống nội dung câu.';
+
+  @override
+  String get noteImageTooLong => 'Ghi chú quá dài để chia sẻ trong một ảnh.';
+
+  @override
+  String get noteImageShareError => 'Không thể chia sẻ ảnh. Vui lòng thử lại.';
+
+  @override
   String get saveNote => 'Lưu';
 
   @override

@@ -5,6 +5,7 @@ import '../annotations/highlight_presentation.dart';
 import '../annotations/highlight_store.dart';
 import '../l10n/strings.dart';
 import '../reader/reader_model.dart';
+import 'note_share_screen.dart';
 import 'rich_note.dart';
 
 const _olive = Color(0xff495b40);
@@ -591,6 +592,20 @@ class _NoteEditorState extends State<_NoteEditor> {
     }
   }
 
+  void _previewShare() {
+    final note = widget.note!;
+    FocusScope.of(context).unfocus();
+    Navigator.push<void>(
+      context,
+      MaterialPageRoute(
+        builder: (_) => NoteShareScreen(
+          note: note,
+          reference: _reference(widget.model, note.anchor),
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final s = Strings.of(context)!;
@@ -607,6 +622,17 @@ class _NoteEditorState extends State<_NoteEditor> {
             style: const TextStyle(fontSize: 18),
           ),
           actions: [
+            if (widget.note != null)
+              ListenableBuilder(
+                listenable: _controller,
+                builder: (context, _) => IconButton(
+                  tooltip: s.shareNoteImage,
+                  icon: const Icon(Icons.ios_share_rounded),
+                  onPressed: _saving || _controller.encode() != _initial
+                      ? null
+                      : _previewShare,
+                ),
+              ),
             if (widget.note != null)
               IconButton(
                 key: const ValueKey('delete-note'),

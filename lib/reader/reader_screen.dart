@@ -170,19 +170,11 @@ class _ReaderScreenState extends State<ReaderScreen> {
         titleSpacing: 20,
         title: Row(
           children: [
-            Container(
+            Image.asset(
+              'assets/branding/bible-note-icon.png',
               width: 36,
               height: 36,
-              alignment: Alignment.center,
-              decoration: BoxDecoration(
-                color: _olive,
-                borderRadius: BorderRadius.circular(11),
-              ),
-              child: const Icon(
-                Icons.menu_book_rounded,
-                color: Color(0xfffaf5d9),
-                size: 23,
-              ),
+              excludeFromSemantics: true,
             ),
             const SizedBox(width: 12),
             Expanded(

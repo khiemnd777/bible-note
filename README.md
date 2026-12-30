@@ -42,13 +42,14 @@ Mở [danh sách đối chiếu G3](output/g3/vie1934.html) trong trình duyệt
 - Màn hình **Ghi chú** hiển thị màu tô trên câu hoặc đoạn trích. Chấm màu cạnh tên cụm chữ trong danh sách phản ánh màu tô hiện tại trong phạm vi ghi chú.
 - Dùng **B**, **I**, **U** để in đậm, in nghiêng hoặc gạch chân. Chọn văn bản có sẵn hoặc bật định dạng trước khi gõ. Nhấn **Lưu** để lưu cả nội dung và định dạng.
 - Số câu được gạch dưới khi có ghi chú. Chạm chữ có gạch chấm để mở lại ghi chú của phần đó. Nút **Tất cả ghi chú** cạnh **Aa** mở danh sách trên mọi bản dịch. Chạm một ghi chú để đọc, sửa hoặc xóa.
+- Mở ghi chú đã lưu và chạm **Chia sẻ ảnh**. Ảnh PNG chứa toàn bộ câu gốc, tham chiếu, bản dịch và nội dung ghi chú có định dạng. Sau khi xem trước, chạm **Chia sẻ ảnh** để chọn ứng dụng nhận trong bảng chia sẻ của thiết bị. Nếu đang sửa, hãy lưu và mở lại ghi chú trước khi chia sẻ. Ứng dụng tạo ảnh ngay trên thiết bị.
 - Xóa ghi chú giữ nguyên màu tô. Nút xóa màu trong bảng màu chỉ tác động đến vùng chữ đang chọn.
 
 Ứng dụng lưu vùng tô và ghi chú trên thiết bị. Dữ liệu có thể mất khi xóa ứng dụng, xóa dữ liệu hoặc đổi máy. Ứng dụng chưa hỗ trợ tài khoản hay đồng bộ.
 
 ## Chạy từ mã nguồn
 
-Dự án dùng Flutter 3.41.2, Dart 3.11 và các phiên bản thư viện trong `pubspec.lock`. Cần Android SDK hoặc Xcode cùng runtime mô phỏng tương thích. Máy build cần mạng ở lần đầu tải dependencies và SQLite native.
+Dự án dùng Flutter 3.41.2, Dart 3.11 và các phiên bản thư viện trong `pubspec.lock`. Cần Android SDK hoặc Xcode cùng runtime mô phỏng tương thích. Máy build cần mạng ở lần đầu tải dependencies. iOS dùng SQLite hệ thống. Android dùng SQLite đi kèm ứng dụng.
 
 ```sh
 flutter pub get
@@ -56,7 +57,7 @@ flutter devices
 flutter run -d <device-id>
 ```
 
-Tạo APK cài thử Android bằng `flutter build apk --profile`. Tệp đầu ra là `build/app/outputs/flutter-apk/app-profile.apk`. Build cho iOS Simulator bằng `flutter build ios --simulator --debug`. Bản phát hành cho cửa hàng cần cấu hình ký của chủ ứng dụng.
+Tạo APK cài thử Android bằng `flutter build apk --profile`. Tệp đầu ra là `build/app/outputs/flutter-apk/app-profile.apk`. Build cho iOS Simulator bằng `flutter build ios --simulator --debug`. Xem [hồ sơ App Store](docs/phat-hanh-app-store.md) để chuẩn bị bản phát hành iOS và cấu hình ký của chủ ứng dụng.
 
 ## Cấu trúc và dữ liệu
 

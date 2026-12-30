@@ -72,12 +72,16 @@ void main() {
       final fresh = await initial.load(today);
       expect(fresh.startDate, DateTime.utc(2028, 2, 28));
       expect(fresh.chapterMasks, isEmpty);
-      await Future.wait([
+      final masks = await Future.wait([
         initial.setChapterRead(1, 0, true),
         initial.setChapterRead(1, 2, true),
         initial.setChapterRead(365, 3, true),
         initial.setChapterRead(1, 0, true),
       ]);
+      expect(masks[0], anyOf(1, 5));
+      expect(masks[1], anyOf(4, 5));
+      expect(masks[2], 8);
+      expect(masks[3], anyOf(1, 5));
     } finally {
       await initial.close();
     }

@@ -106,6 +106,16 @@ void main() {
       ),
     );
 
+    expect(
+      find.descendant(
+        of: find.byType(AppBar),
+        matching: find.image(
+          const AssetImage('assets/branding/bible-note-icon.png'),
+        ),
+      ),
+      findsOneWidget,
+    );
+
     Future<void> tap(Finder target) async {
       await tester.ensureVisible(target);
       await tester.pumpAndSettle();

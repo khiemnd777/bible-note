@@ -106,21 +106,24 @@ class ReadingProgressStore {
     );
     final flag = 1 << chapterIndex;
     final all = ReadingPlan.completedMask(day);
-    final rows = await _db.customWriteReturning(
-      '''
-      INSERT INTO canonical_365_chapters (day, chapter_mask) VALUES (?, ?)
-      ON CONFLICT (day) DO UPDATE SET chapter_mask =
-        (COALESCE(chapter_mask, ?) & ?) | excluded.chapter_mask
-      RETURNING chapter_mask
-      ''',
-      variables: [
-        Variable(day),
-        Variable(isRead ? flag : 0),
-        Variable(all),
-        Variable(isRead ? all : all ^ flag),
-      ],
-    );
-    return rows.single.read<int>('chapter_mask');
+    // Keep the mask read in the write transaction on SQLite versions without RETURNING.
+    return _db.transaction(() async {
+      await _db.customStatement(
+        '''
+        INSERT INTO canonical_365_chapters (day, chapter_mask) VALUES (?, ?)
+        ON CONFLICT (day) DO UPDATE SET chapter_mask =
+          (COALESCE(chapter_mask, ?) & ?) | excluded.chapter_mask
+        ''',
+        [day, isRead ? flag : 0, all, isRead ? all : all ^ flag],
+      );
+      final row = await _db
+          .customSelect(
+            'SELECT chapter_mask FROM canonical_365_chapters WHERE day = ?',
+            variables: [Variable(day)],
+          )
+          .getSingle();
+      return row.read<int>('chapter_mask');
+    });
   }
 
   Future<void> close() => _db.close();

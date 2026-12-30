@@ -112,6 +112,26 @@ class StringsEn extends Strings {
   String get editNote => 'Edit note';
 
   @override
+  String get shareNoteImage => 'Share image';
+
+  @override
+  String get noteImagePreview => 'Image preview';
+
+  @override
+  String get noteImageHeading => 'Note';
+
+  @override
+  String get noteImageEmptyVerse =>
+      'This translation leaves the verse text blank.';
+
+  @override
+  String get noteImageTooLong => 'This note is too long to share in one image.';
+
+  @override
+  String get noteImageShareError =>
+      'Could not share the image. Please try again.';
+
+  @override
   String get saveNote => 'Save';
 
   @override
